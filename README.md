@@ -618,6 +618,7 @@ Some good places to visit:
 
 - [OSINT framework](https://osintframework.com/) focused on gathering information from free tools or resources.
 - [h8mail](https://github.com/khast3x/h8mail): Password Breach Hunting & Email OSINT tool, locally or using premium services. Supports chasing down related email
+- [Dark Radar](https://investigation.darkradar.com/investigate): Infostealer leak search for domains, emails and usernames, with a free API.
 - [PwnBin](https://github.com/kahunalu/pwnbin): Python Pastebin Webcrawler that returns list of public pastebins containing keywords
 - [ODBParser](https://securityonline.info/odbparser-osint-tool/): OSINT tool to search, parse and dump only the open Elasticsearch and MongoDB directories.
 - [pastego](https://github.com/notdodo/pastego): Scrape/Parse Pastebin using GO and expression grammar (PEG)
