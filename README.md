@@ -755,6 +755,7 @@ Some good places to visit:
 - [dns-rebind-toolkit](https://github.com/brannondorsey/dns-rebind-toolkit): A front-end JavaScript toolkit for creating DNS rebinding attacks.
 - [Bypass firewalls by abusing DNS history](https://github.com/vincentcox/bypass-firewalls-by-DNS-history): Firewall bypass script based on DNS history records. This script will search for DNS A history records and check if the server replies for that domain. Handy for bugbounty hunters.
 - [dnstwist](https://github.com/elceef/dnstwist): Domain name permutation engine for detecting typo squatting, phishing and corporate espionage
+- [Impostro](https://impostro.com): Free checker for resolving lookalike domains impersonating a brand, no account; open-source variant generator at github.com/impostro/lookalike-variants.
 - [Can I take over XYZ?](https://github.com/EdOverflow/can-i-take-over-xyz): a list of services and how to claim (sub)domains with dangling DNS records.
 - [SubR3con](https://github.com/rohitcoder/SubR3con): is a script written in python. It uses Sublist3r to enumerate all subdomains of specific target and then it checks for stauts code for possible subdomain takeover vulnerability. This works great with Subover.go
 - [TakeOver-v1](https://github.com/samhaxr/TakeOver-v1): script extracts CNAME record of all subdomains at once. TakeOver saves researcher time and increase the chance of finding subdomain takeover vulnerability.
