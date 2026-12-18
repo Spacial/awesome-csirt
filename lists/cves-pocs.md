@@ -85,8 +85,8 @@ Some CVEs PoCs repos on github or internet.
 - [Microsoft Windows - CryptoAPI (Crypt32.dll) Elliptic Curve Cryptography (ECC) Spoof Code-Signing Certificate](https://www.exploit-db.com/exploits/47933)
 - Glueball, CVE-2020-1464: [Interesting tactic by Ratty & Adwind for distribution of JAR appended to signed MSI – CVE-2020-1464](https://www.securityinbits.com/malware-analysis/interesting-tactic-by-ratty-adwind-distribution-of-jar-appended-to-signed-msi/), [GlueBall: The story of CVE-2020–1464](https://medium.com/@TalBeerySec/glueball-the-story-of-cve-2020-1464-50091a1f98bd)
 - Analysis of Recently Fixed IE Zero-Day: [CVE-2020-1380](https://www.trendmicro.com/en_us/research/20/h/cve-2020-1380-analysis-of-recently-fixed-ie-zero-day.html)
-- [MIcrosoft-Word-Use-After-Free](https://github.com/whiteHat001/MIcrosoft-Word-Use-After-Free) - Word Docx with exploit.
-- [Half Life 1](https://hackerone.com/reports/832750) - Buffer overflow In hl.exe's launch -game argument allows an attacker to execute arbitrary code locally or from browser
+- [MIcrosoft-Word-Use-After-Free](https://github.com/whiteHat001/MIcrosoft-Word-Use-After-Free): Word Docx with exploit.
+- [Half Life 1](https://hackerone.com/reports/832750): Buffer overflow In hl.exe's launch -game argument allows an attacker to execute arbitrary code locally or from browser
 - [PoC for enabling wdigest to bypass credential guard](https://gist.github.com/N4kedTurtle/8238f64d18932c7184faa2d0af2f1240)
 - Zerologon exploit Test tool for: [CVE-2020-1472](https://github.com/SecuraBV/CVE-2020-1472/) [paper](https://www.secura.com/blog/zero-logon) [PoC exploit](https://github.com/dirkjanm/CVE-2020-1472/). Another tools: [ze0Dump](https://github.com/bb00/zer0dump), [SharpZeroLogon](https://github.com/nccgroup/nccfsas/) - [From Lares Labs: Defensive Guidance for ZeroLogon](https://www.lares.com/blog/from-lares-labs-defensive-guidance-for-zerologon-cve-2020-1472/), [another exploit](https://github.com/BC-SECURITY/Invoke-ZeroLogon), [A different way of abusing Zerologon (CVE-2020-1472)](https://dirkjanm.io/a-different-way-of-abusing-zerologon/) [ZeroLogon detected by Microsoft Defender for Identity](https://techcommunity.microsoft.com/t5/microsoft-365-defender/zerologon-is-now-detected-by-microsoft-defender-for-identity-cve/ba-p/1734034), [Invoke-ZeroLogon](https://github.com/BC-SECURITY/Invoke-ZeroLogon)
 - [CobaltStrike-BOF](https://github.com/Yaxser/CobaltStrike-BOF): Collection of beacon BOF written to learn windows and cobaltstrike
@@ -238,7 +238,7 @@ Some CVEs PoCs repos on github or internet.
 ## Others
 
 - Tenable a lot of [Proof of Concepts](https://github.com/tenable/poc)
-- [misc PoC - Internet of (In)Security Things](https://github.com/mcw0/PoC):
+- [misc PoC - Internet of (In)Security Things](https://github.com/mcw0/PoC)
   - [Dahua Console](https://github.com/mcw0/DahuaConsole), access internal debug console and/or other researched functions in Dahua devices. Feel free to contribute in this project.
   - [Geovision Inc. IP Camera](https://github.com/mcw0/PoC/blob/master/Geovision%20IP%20Camera%20Multiple%20Remote%20Command%20Execution%20-%20Multiple%20Stack%20Overflow%20-%20Double%20free%20-%20Unauthorized%20Access.txt), with a lot others in this [repo](https://github.com/mcw0/PoC)
 - [Disclosures](https://github.com/DrunkenShells/Disclosures) by DrunkenShells
