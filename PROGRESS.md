@@ -24,7 +24,7 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 ## Done
 
-_(none yet)_
+None yet.
 
 [#50]: https://github.com/Spacial/awesome-csirt/issues/50
 [#51]: https://github.com/Spacial/awesome-csirt/issues/51
