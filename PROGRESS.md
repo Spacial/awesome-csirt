@@ -10,6 +10,7 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
   - [x] Normalize list markers and nesting (whitespace-only changes) — PR #64: `*`→`-` in 5 lists files, 1-space/stray indents fixed, orphaned and gap-indented sublists flattened
   - [x] Re-enable MD004/MD005/MD007 in `.markdownlint-cli2.jsonc` once conformant — done in PR #64; CI green at e120612
   - [ ] Close #50 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
+- [x] [#52] Open CONTRIBUTING section in Contents — created `CONTRIBUTING.md` (fixes broken intro link) + `## Contributing` section with TOC entry
 - [ ] [#51] Split README.md into topic pages under lists/
   - [ ] Audit top-level sections and item counts
   - [ ] Move largest sections to `lists/<topic>.md`, one per PR
@@ -30,3 +31,4 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 [#50]: https://github.com/Spacial/awesome-csirt/issues/50
 [#51]: https://github.com/Spacial/awesome-csirt/issues/51
+[#52]: https://github.com/Spacial/awesome-csirt/issues/52
