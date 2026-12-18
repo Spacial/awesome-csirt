@@ -13,7 +13,6 @@ Some Reaper vulnerables systems.
 
 ## IP Cameras
 
-* [AVTECH](https://github.com/Trietptm-on-Security/AVTECH)
 * [Goahead](https://pierrekim.github.io/blog/2017-03-08-camera-goahead-0day.html)
 * [JAWS](https://www.pentestpartners.com/blog/pwning-cctv-cameras/)
 
@@ -35,7 +34,6 @@ SingCERT recommends some actions to protect yourself (with by product: protectin
 - http://blog.netlab.360.com/iot_reaper-a-rappid-spreading-new-iot-botnet-en/
 - https://research.checkpoint.com/new-iot-botnet-storm-coming
 - https://www.drizgroup.com/driz_group_blog/reaper-iot-botnet-threatens-to-take-down-websites
-- https://www.csa.gov.sg/singcert/news/advisories-alerts/enhancing-the-security-of-internet-connected-devices
 
 ## IOCs
 

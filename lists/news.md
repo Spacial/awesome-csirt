@@ -60,7 +60,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Big name corporations more likely to commit fraud | WSU Insider | Washington State University](https://news.wsu.edu/2021/02/02/big-name-corporations-likely-commit-fraud/)
 - [Know, Prevent, Fix: A framework for shifting the discussion around vulnerabilities in open source](https://opensource.googleblog.com/2021/02/know-prevent-fix-framework-for-shifting-discussion-around-vulnerabilities-in-open-source.html)
 - [Shadow Attacks Let Attackers Replace Content in Digitally Signed PDFs](https://thehackernews.com/2021/02/shadow-attacks-let-attackers-replace.html?m=1)
-- [Researchers Unveil New Linux Malware Linked to Chinese Hackers](https://amp.thehackernews.com/thn/2021/03/researchers-unveil-new-linux-malware.html)
 - [Go malware is now common, having been adopted by both APTs and e-crime groups](https://www.zdnet.com/article/go-malware-is-now-common-having-been-adopted-by-both-apts-and-e-crime-groups/)
 - [Data Breach – Seguradora](https://www.defcon-lab.org/data-breach-seguradora//)
 - [Chinese government-run facial recognition system hacked by tax fraudsters: report](https://www.scmp.com/tech/tech-trends/article/3127645/chinese-government-run-facial-recognition-system-hacked-tax)
@@ -73,14 +72,11 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Experts demonstrated how to hack a utility and take over a smart meter](https://securityaffairs.co/wordpress/117001/ics-scada/ot-network-hack-smart-meters.html)
 - [Israel Launches ‘Stuxnet 3.0’ On Iran — CyberHoot](https://cyberhoot.medium.com/israel-launches-stuxnet-3-0-on-iran-cyberhoot-a63943b8f785)
 - [Luca App: CCC calls for an immediate moratorium](https://www.ccc.de/en/updates/2021/luca-app-ccc-fordert-bundesnotbremse)
-- [Sanctioned Firm Accused of Helping Russian Intelligence Was Part of Microsoft’s Early Vuln Access Program — MAPP](https://zetter.substack.com/p/sanctioned-firm-accused-of-helping)
 - [Report: The Rise Of Global Cybersecurity Venture Funding](https://about.crunchbase.com/cybersecurity-research-report-2021/)
-- [Vulnerability Management is Hard! Using CVSS and other scoring to prioritize patching](https://www.scythe.io/library/vulnerability-management-is-hard-using-cvss-and-other-scoring-to-prioritize-patching)
 - [Cybercriminals Using Telegram Messenger to Control ToxicEye Malware](https://thehackernews.com/2021/04/cybercriminals-using-telegram-messenger.html)
 - [Attackers can hide 'external sender' email warnings with HTML and CSS](https://www.bleepingcomputer.com/news/security/attackers-can-hide-external-sender-email-warnings-with-html-and-css/)
 - [Cybercriminals evolving their tactics to exploit collective human interest](https://www.helpnetsecurity.com/2021/04/26/cybercriminals-evolving-tactics/)
 - [Password manager Passwordstate hacked to deploy malware on customer systems](https://therecord.media/password-manager-passwordstate-hacked-to-deploy-malware-on-customer-systems/)
-- [Supply chain attack on the password manager Clickstudios - PASSWORDSTATE](https://www.csis.dk/newsroom-blog-overview/2021/moserpass-supply-chain/)
 - [Analysis Report (AR21-112A)](https://us-cert.cisa.gov/ncas/analysis-reports/ar21-112a): CISA Identifies SUPERNOVA Malware During Incident Response.
 - [Ransomware Attack Vectors Shift as New Software Vulnerability Exploits Abound](https://www.coveware.com/blog/ransomware-attack-vectors-shift-as-new-software-vulnerability-exploits-abound)
 - Alert (AA21-116A) [Russian Foreign Intelligence Service (SVR) Cyber Operations: Trends and Best Practices for Network Defenders](https://us-cert.cisa.gov/ncas/alerts/aa21-116a)
@@ -98,7 +94,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [DigitalOcean says customer billing data accessed in data breach](https://techcrunch.com/2021/04/28/digitalocean-customer-billing-data-breach/)
 - [An alarming 85% of organizations using Microsoft 365 have suffered email data breaches, research by Egress reveals](https://www.egress.com/en-us/news/an-alarming-85-of-organizations-using-microsoft-365-have-suffered-email-data-breaches-research-by-egress-reveals)
 - [Data of 100+ million Android users exposed via misconfigured cloud services](https://www.bleepingcomputer.com/news/security/data-of-100-plus-million-android-users-exposed-via-misconfigured-cloud-services/)
-- [Cybercrime, new Quakbot campaign via stolen email conversation](https://www.difesaesicurezza.com/en/defence-and-security/cybercrime-new-quakbot-campaign-via-stolen-email-conversation/)
 - [It’s Time to Prepare for a Rise in Insider Threats](https://threatpost.com/prepare-rise-insider-threats/166272/)
 - [The Full Story of the Stunning RSA Hack Can Finally Be Told](https://www.wired.com/story/the-full-story-of-the-stunning-rsa-hack-can-finally-be-told/)
 - [Ransomware Unmasked: Dispute Reveals Ransomware TTPs](https://geminiadvisory.io/ransomware-unmasked/)
@@ -126,7 +121,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Sprawling cyber-espionage campaign linked to Chinese military unit](https://therecord.media/sprawling-cyber-espionage-campaign-linked-to-chinese-military-unit/)
 - [Russia’s most aggressive ransomware group disappeared. It’s unclear who made that happen.](https://www.nytimes.com/2021/07/13/us/politics/russia-hacking-ransomware-revil.html)
 - [RTF Report: Combatting Ransomware](https://securityandtechnology.org/ransomwaretaskforce/report/)
-- [A wireless carrier was just hit by a data breach – Check your email](https://www.komando.com/security-privacy/mint-mobile-data-breach/798175/)
 - [Beyond Kaseya: Everyday IT Tools Can Offer ‘God Mode’ for Hackers](https://www.wired.com/story/it-management-tools-hacking-jamf-kaseya/)
 - [15-Year-Old Linux Netfilter Vulnerability Let Hackers Bypass All Modern Security Mitigations](https://gbhackers.com/15-year-old-linux-netfilter-vulnerability/)
 - [Top prevalent malware with a thousand campaigns migrates to macOS](https://research.checkpoint.com/2021/top-prevalent-malware-with-a-thousand-campaigns-migrates-to-macos/)
@@ -153,14 +147,12 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Bizzaro: Brazilian Trojan ensued as sophisticated backdoor risking European & U.S. Banks](https://www.secureblink.com/cyber-security-news/bizzaro:-brazilian-trojan-ensued-as-sophisticated-backdoor-risking-european-and-u.s.-banks)
 - [Malware Can Use This Trick to Bypass Ransomware Defense in Antivirus Solutions](https://thehackernews.com/2021/06/malware-can-use-this-trick-to-bypass.html)
 - [NSA warns of threat actors compromising entire 5G networks via cloud systems](https://therecord.media/nsa-warns-of-threat-actors-compromise-entire-5g-networks-via-cloud-systems/)
-- [Eberspächer Group’s infrastructure has been offline for days in a cyberattack (I believe ransomware).](https://twitter.com/GossiTheDog/status/1453285269751410689)
 - [Beg Bounties](https://www.troyhunt.com/beg-bounties/)
 - [Sushi has paid a bounty of $1M in USDC](https://twitter.com/josephdelong/status/1431314816698916865?s=09) #bughunt
 - [An update on 0day CVE-2021-43798: Grafana directory traversal](https://grafana.com/blog/2021/12/08/an-update-on-0day-cve-2021-43798-grafana-directory-traversal/)
 - [Ransomware gangs are abusing a zero-day in EntroLink VPN appliances](https://therecord.media/ransomware-gangs-are-abusing-a-zero-day-in-entrolink-vpn-appliances/)
 - [Researchers Uncover 'Pink' Botnet Malware That Infected Over 1.6 Million Devices](https://thehackernews.com/2021/11/researchers-uncover-pink-botnet-malware.html)
 - [Zoom Supports Continued Access for Basic Users with Advertising Program](https://blog.zoom.us/zoom-continued-access-for-basic-users-with-advertising-program/)
-- [Microsoft cannot advertise themselves as the security leader with 8000 security employees and trillions of signals if they cannot prevent their own Office365 platform being directly used to launch Conti ransomware.](https://twitter.com/GossiTheDog/status/1449087925740838922)
 - [Antitrust battle latest: Google, Facebook 'colluded' to smash Apple's privacy protections](https://www.theregister.com/2021/10/22/google_facebook_antitrust_complaint/)
 - [The US is worried that hackers are stealing data today so quantum computers can crack it in a decade](https://www.technologyreview.com/2021/11/03/1039171/hackers-quantum-computers-us-homeland-security-cryptography/)
 - [Addition of Certain Entities to the Entity List](https://www.federalregister.gov/documents/2021/11/04/2021-24123/addition-of-certain-entities-to-the-entity-list), Bureau of Industry and Security, Commerce.
@@ -185,7 +177,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [United Nations Targeted With Emotet Malware Phishing Attack](https://www.bleepingcomputer.com/news/security/united-nations-targeted-with-emotet-malware-phishing-attack/)
 - [Spies Can Listen To Your Conversations By Analyzing A Light Bulb In Your Room](https://www.techworm.net/2020/06/spies-listen-conversations-light-bulb.html)
 - [Who’s Behind Wednesday’s Epic Twitter Hack?](https://krebsonsecurity.com/2020/07/whos-behind-wednesdays-epic-twitter-hack/)
-- [A catastrophe at Twitter](https://www.getrevue.co/profile/caseynewton/issues/a-catastrophe-at-twitter-263960)
 - [Hackers Convinced Twitter Employee to Help Them Hijack Accounts](https://www.vice.com/en_us/article/jgxd3d/twitter-insider-access-panel-account-hacks-biden-uber-bezos)
 - [Ransomware gang demands $7.5 million from Argentinian ISP](https://www.zdnet.com/article/ransomware-gang-demands-7-5-million-from-argentinian-isp/)
 - [The TikTok War](https://stratechery.com/2020/the-tiktok-war/)
@@ -203,15 +194,12 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Now you C me, now you don't: An introduction to the hidden attack surface of interpreted languages](https://securitylab.github.com/research/now-you-c-me)
 - [The Sound of Silence: Mining Security Vulnerabilities fromSecret Integration Channels in Open-Source Projects](https://arxiv.org/pdf/2009.01694.pdf)
 - [Hackers stole 738 GB of data from Australian government agency](https://www.hackread.com/hackers-stole-738-gb-data-australian-government-agency/)
-- [GhostDNSbusters](https://team-cymru.com/2020/09/08/ghostdnsbusters/): Illuminating GhostDNS Infrastructure
 - [Rampant Kitten – An Iranian Espionage Campaign](https://research.checkpoint.com/2020/rampant-kitten-an-iranian-espionage-campaign/)
 - [We need to talk about criminal hackers using Cobalt Strike, says Cisco Talos](https://www.theregister.com/2020/09/24/cobalt_strike_cisco_talos/) paper: [The art and science of detecting Cobalt Strike](https://talos-intelligence-site.s3.amazonaws.com/production/document_files/files/000/095/031/original/Talos_Cobalt_Strike.pdf)
 - [Let's Stop the 5G Hysteria: Understanding Hoaxes and Disinformation Campaigns](https://www.troyhunt.com/lets-stop-the-5g-hysteria-understanding-hoaxes-and-disinformation-campaigns/)
 - [Online avatar service Gravatar allows mass collection of user info](https://www.bleepingcomputer.com/news/security/online-avatar-service-gravatar-allows-mass-collection-of-user-info/)
 - [ZeroLogon is now detected by Microsoft Defender for Identity (CVE-2020-1472 exploitation)](https://techcommunity.microsoft.com/t5/microsoft-365-defender/zerologon-is-now-detected-by-microsoft-defender-for-identity-cve/ba-p/1734034)
-- [Advisory 2020-017: Resumption of Emotet malware campaign](https://www.cyber.gov.au/acsc/view-all-content/advisories/advisory-2020-017-resumption-emotet-malware-campaign)
 - [An overview of targeted attacks and APTs on Linux](https://securelist.com/an-overview-of-targeted-attacks-and-apts-on-linux/98440/)
-- [More than 247,000 Microsoft Exchange servers are still vulnerable to attacks exploiting the CVE-2020-0688 RCE issue impacting Exchange Server.](https://securityaffairs.co/wordpress/108946/hacking/vulnerable-exchange-servers.html?utm_source=rss&utm_medium=rss&utm_campaign=vulnerable-exchange-servers) and [Phishing for SYSTEM on Microsoft Exchange (CVE-2020-0688)](https://blog.rapid7.com/2020/04/06/phishing-for-system-on-microsoft-exchange-cve-2020-0688/)
 - [The Fresh Smell of ransomed coffee](https://decoded.avast.io/martinhron/the-fresh-smell-of-ransomed-coffee/)
 - [NPM nukes NodeJS malware opening Windows, Linux reverse shells](https://www.bleepingcomputer.com/news/security/npm-nukes-nodejs-malware-opening-windows-linux-reverse-shells/)
 - [The state of checkra1n on iOS 14](https://checkra.in/news/2020/09/iOS-14-announcement)
@@ -223,8 +211,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [MICROSOFT TEAMS FOR MACOS LOCAL PRIVILEGE ESCALATION](https://www.offensive-security.com/offsec/microsoft-teams-macos-local-privesc/)
 - [Cybercriminals Can Now Bypass Security Solutions and Implant Malicious Emails Directly into Inboxes with "Email Appender"](https://blog.knowbe4.com/cybercriminals-can-now-bypass-security-solutions-and-implant-malicious-emails-directly-into-inboxes-with-email-appender)
 - [macOS has checked app signatures online for over 2 years](https://eclecticlight.co/2020/11/25/macos-has-checked-app-signatures-online-for-over-2-years/)
-- [An Inconvenient Truth: Ransomware Gangs Are Pivoting To Healthcare As Pandemic Grips US](https://www.ampcuscyber.com/blogs/an-inconvenient-truth-ransomware-gangs-are-pivoting-to-healthcare-as-pandemic-grips-us/)
-- [Investigation with a twist: an accidental APT attack and averted data destruction](https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/incident-response-polar-ransomware-apt27/)
 - [How the U.S. Military Buys Location Data from Ordinary Apps](https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x)
 - [My Phone Was Spying on Me, so I Tracked Down the Surveillants](https://nrkbeta.no/2020/12/03/my-phone-was-spying-on-me-so-i-tracked-down-the-surveillants/)
 - [APT annual review: What the world’s threat actors got up to in 2020](https://securelist.com/apt-annual-review-what-the-worlds-threat-actors-got-up-to-in-2020/99574/)
@@ -247,9 +233,7 @@ Security news and articles, grouped by year (newest first). Year = section the i
 
 ## 2019
 
-- [Over 25,000 Linksys Smart Wi-Fi routers vulnerable to sensitive information disclosure flaw](https://badpackets.net/over-25000-linksys-smart-wi-fi-routers-vulnerable-to-sensitive-information-disclosure-flaw/), - [models affected](https://pastebin.com/raw/ZHgWnu4C)
 - [How does Apple (privately) find your offline devices?](https://blog.cryptographyengineering.com/2019/06/05/how-does-apple-privately-find-your-offline-devices/): A Few Thoughts on Cryptographic Engineering
-- [Chromecast hack promoting PewDiePie reveals security bug](https://www.siliconrepublic.com/enterprise/chromecast-hack-pewdiepie) - [github](https://github.com/ACA30/CastHack)
 - [Ask HN: Good technical GDPR resources? | Hacker News](https://news.ycombinator.com/item?id=18801732)
 - [First-Ever UEFI Rootkit Tied to Sednit APT | Threatpost | The first stop for security news](https://threatpost.com/uefi-rootkit-sednit/140420/)
 - [UNDERCLOCKING THE ESP8266 LEADS TO WIFI WEIRDNESS](https://hackaday.com/2019/01/04/underclocking-the-esp8266-leads-to-wifi-weirdness/): Sometimes the best hacks come from the most basic of questions. In this case, [CNLohr] was wondering what would happen if he started to reduce the clock speed of the ESP8266’s Baseband PLL (BBPLL) while still trying to communicate with it.
@@ -273,7 +257,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [FBI agent accidentally reveals own 8chan posts; attempts to redirect white supremacist rage against Russia](https://ceinquiry.wordpress.com/2019/06/17/fbi-8chan/)
 - [An Army of Robot Surveillance Guards Is Coming](https://www.aclu.org/blog/privacy-technology/surveillance-technologies/army-robot-surveillance-guards-coming)
 - [Viral App FaceApp Now Owns Access To More Than 150 Million People's Faces And Names](https://www.forbes.com/sites/johnkoetsier/2019/07/17/viral-app-faceapp-now-owns-access-to-more-than-150-million-peoples-faces-and-names/#11d7a9fa62f1)
-- [EvilGnome: Rare Malware Spying on Linux Desktop Users](https://www.intezer.com/blog-evilgnome-rare-malware-spying-on-linux-desktop-users/)
 - [Capital One Data Theft Impacts 106M People](https://krebsonsecurity.com/2019/07/capital-one-data-theft-impacts-106m-people/)
 - [The Encryption Debate Is Over - Dead At The Hands Of Facebook](https://www.forbes.com/sites/kalevleetaru/2019/07/26/the-encryption-debate-is-over-dead-at-the-hands-of-facebook/)
 - [Attorney General William Barr on Encryption Policy](https://www.schneier.com/blog/archives/2019/07/attorney_genera_1.html)
@@ -281,8 +264,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Hundreds of exposed Amazon cloud backups found leaking sensitive data](https://techcrunch.com/2019/08/09/aws-ebs-cloud-backups-leak/)
 - [Inside the Hidden World of Elevator Phone Phreaking](https://www.wired.com/story/elevator-phone-phreaking-defcon/)
 - [GDPR privacy law exploited to reveal personal data](https://www.bbc.co.uk/news/technology-49252501)
-- [Pulse Secure VPN servers vulnerable to CVE-2019-11510 by country](https://docs.google.com/spreadsheets/d/1ynf6Eh0Z3j1-HWxHHd3HgqqmgxqGSTckZpvWj6D52gw/edit#gid=1141509958) – Scan date: August 31, 2019
-- [Fraudsters deepfake CEO’s voice to trick manager into transferring $243,000](https://thenextweb.com/security/2019/09/02/fraudsters-deepfake-ceos-voice-to-trick-manager-into-transferring-243000/)
 - [600,000 GPS trackers for people and pets are using 123456 as a password](https://arstechnica.com/information-technology/2019/09/600000-gps-trackers-for-people-and-pets-are-using-123456-as-a-password/#p3)
 - [The Work Diary of Parisa Tabriz, Google’s ‘Security Princess’](https://www.nytimes.com/2019/09/05/business/parisa-tabriz-google-work-diary.html)
 - [Google accused of secretly feeding personal data to advertisers](https://www.irishtimes.com/business/technology/google-accused-of-secretly-feeding-personal-data-to-advertisers-1.4007629)
@@ -294,17 +275,14 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Schneier slams Australia's encryption laws and CyberCon speaker bans](https://www.zdnet.com/article/schneier-slams-australias-encryption-laws-cybercon-speaker-bans/)
 - [China’s New Cybersecurity Program: NO Place to Hide](https://www.chinalawblog.com/2019/09/chinas-new-cybersecurity-program-no-place-to-hide.html)
 - [Clash Over Surveillance Software Turns Personal in Germany](https://www.bloomberg.com/news/articles/2019-10-13/clash-over-surveillance-software-turns-personal-in-germany)
-- [New surveillance tech means you'll never be anonymous again](https://www.wired.co.uk/article/surveillance-technology-biometrics)
 - [The Untold Story of the 2018 Olympics Cyberattack, the Most Deceptive Hack in History](https://www.wired.com/story/untold-story-2018-olympics-destroyer-cyberattack/)
 - SCHILLING: [If You Value Freedom On The Internet, Stop Using Google Chrome](https://dailycaller.com/2019/10/22/schilling-stop-google-chrome/)
-- [Uncovered: 265 coordinated fake local media outlets serving Indian interests](https://www.disinfo.eu/2019/11/13/uncovered:-265-coordinated-fake-local-media-outlets-serving-indian-interests/). [map](https://www.google.com/maps/d/viewer?ll=2.171532852531854,0&z=2&mid=1-_KpPuAyLGUhz_R84V12Hu5C_i2oJPSs).
 - [How Attackers Could Hijack Your Android Camera to Spy on You](https://www.checkmarx.com/blog/how-attackers-could-hijack-your-android-camera)
 - [Here’s why pop culture and passwords don’t mix](https://blog.mozilla.org/firefox/pop-culture-bad-passwords/)
 - [Private Internet Access VPN to be acquired by malware company founded by former Israeli spy](https://telegra.ph/Private-Internet-Access-VPN-acquired-by-malware-business-founded-by-former-Israeli-spies-12-01)
 - [Is true hacking dead? What we lost.](http://c0de517e.blogspot.com/2019/12/is-true-hacking-dead-what-we-lost.html)
 - [Some Fortinet products shipped with hardcoded encryption keys](https://www.zdnet.com/article/some-fortinet-products-shipped-with-hardcoded-encryption-keys/)
 - [Microsoft says new Dexphot malware infected more than 80,000 computers](https://www.zdnet.com/article/microsoft-says-new-dexphot-malware-infected-more-than-80000-computers/)
-- [We are pleased to announce the factorization of RSA-240](https://lists.gforge.inria.fr/pipermail/cado-nfs-discuss/2019-December/001139.html)
 - [Ministry for Foreign Affairs launches a bug bounty programme for finding vulnerabilities in online services](https://valtioneuvosto.fi/en/article/-/asset_publisher/ministry-for-foreign-affairs-launches-a-bug-bounty-programme-for-finding-vulnerabilities-in-online-services)
 - [The Great Cannon DDoS Tool Used Against Hong Kong Protestors’ Forum](https://www.bleepingcomputer.com/news/security/the-great-cannon-ddos-tool-used-against-hong-kong-protestors-forum/)
 - [Two Carbanak hackers sentenced to eight years in prison in Kazakhstan](https://therecord.media/two-carbanak-hackers-sentenced-to-eight-years-in-prison-in-kazakhstan/)
@@ -375,7 +353,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 
 ## 2017
 
-- [Abusing NVIDIA’s node.js to bypass application whitelisting](https://www.sec-consult.com/en/blog/2017/04/application-whitelisting-application/index.html)
 - [ORIGIN OF WIRELESS SECURITY](https://hackaday.com/2017/03/02/great-hacks-of-history-the-marconi-radio-hack-1903/): THE MARCONI RADIO HACK OF 1903
 
 ### Politics
@@ -393,7 +370,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 
 ## 2014
 
-- [Password Security:](https://diogomonica.com/2014/10/11/password-security-why-the-horse-battery-staple-is-not-correct/): Why the horse battery staple is not correct
 
 ## 2013
 
@@ -415,7 +391,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Explotación de sistemas de pagos NFC en Monterrey, Nuevo Leon - TPX MX SA DE CV](https://tpx.mx/cursos/nfc-hacking/monterrey)
 - Black Hat 2018: [Stealthy Kernel Attack Flies Under Windows Mitigation Radar](https://threatpost.com/stealthy-new-kernel-attack-flies-under-windows-mitigation-radar/134847/) on Threatpost
 - Q: Why Do Keynote Speakers Keep Suggesting That Improving Security Is Possible? [A: Because Keynote Speakers Make Bad Life Decisions and Are Poor Role Models](https://www.usenix.org/conference/usenixsecurity18/presentation/mickens)
-- [Spyware Company Leaves ‘Terabytes’ of Selfies, Text Messages, and Location Data Exposed Online - Motherboard](https://motherboard.vice.com/en_us/article/9kmj4v/spyware-company-spyfone-terabytes-data-exposed-online-leak)
 
 ### Politics
 
@@ -426,12 +401,8 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [violencia-nao-tem-partido](https://github.com/okfn-brasil/violencia-nao-tem-partido/): Hate crimes monitor for political motivated assaults in Brazil.
 - [Our Security Community - Microsoft Tech Community - 57519](https://techcommunity.microsoft.com/t5/Security-Privacy-Compliance/Our-Security-Community/td-p/57519)
 - [How social media is crippling democracy, and why we seem powerless to stop it](https://www.zdnet.com/article/how-weaponized-social-media-is-crippling-democracy-and-why-were-helpless-to-stop-it/)
-- [GLOBAL COMMISSION INTRODUCES SIX CRITICAL NORMS TOWARDS CYBER STABILITY](https://cyberstability.org/news/global-commission-introduces-six-critical-norms-towards-cyber-stability/)
 - [IGF 2018 WS #366 Proliferation, Cyber Stability and State Responsibility](https://www.intgovforum.org/multilingual/content/igf-2018-ws-366-proliferation-cyber-stability-and-state-responsibility)
-- [Web Browsing Data Offer Better Election Predictions | Research](http://www.bu.edu/research/articles/better-election-predictions/)
 - [Twitter is Trying to Erase the Past](https://fightthefuture.org/article/twitter-is-trying-to-erase-the-past/)
-- [Freedom on the Net Countries](https://freedomhouse.org/report/countries-net-freedom-2018)
-- [OpenSanctions](https://docs.alephdata.org/data-commons/sanctions): OpenSanctions is a database of persons and companies of political, criminal, or economic interest. We combine sanctioned entities, politically exposed persons, and other public information. [OpenSanctions.org](https://github.com/alephdata/opensanctions)
 - [Avast fights off cyber-espionage attempt, Abiss](https://blog.avast.com/ccleaner-fights-off-cyberespionage-attempt-abiss)
 - [I Lived Through A Stupid Coup. America Is Having One Now](https://medium.com/indica/i-lived-through-a-coup-america-is-having-one-now-437934b1dac3)
 - [In secret Facebook groups, America's best warriors share racist jabs, lies about 2020, even QAnon theories](https://www.nbcnews.com/news/military/secret-facebook-groups-america-s-best-warriors-share-racist-jabs-n1263985)
@@ -452,7 +423,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Want to Know if the Election was Hacked? Look at the Ballots](https://medium.com/@jhalderm/want-to-know-if-the-election-was-hacked-look-at-the-ballots-c61a6113b0ba)
 - [Ich sehe, also bin ich ... Du](https://media.ccc.de/v/31c3_-_6450_-_de_-_saal_1_-_201412272030_-_ich_sehe_also_bin_ich_du_-_starbug#video&t=1)
 - [Public Testing of Brazilian e-Voting Machines](https://github.com/epicleet/tps2017)
-- [Top Voting Machine Vendor Admits It Installed Remote-Access Software on Systems Sold to States](https://motherboard.vice.com/en_us/article/mb4ezy/top-voting-machine-vendor-admits-it-installed-remote-access-software-on-systems-sold-to-states)
 - [Transparency](https://github.com/FreeAndFair/Transparency/tree/master/Presentations): This repository contains artifacts generated by Free & Fair, including every proposal Free & Fair has submitted to governments, funding agencies, and other organizations in response to RFI, RFP, and other solicitations.
 
 ### Health
@@ -465,7 +435,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - "[The truly harmful targeted ads aren’t the ones trying to sell us something we’ve already searched for. It’s the ones that undermine our autonomy by covertly manipulating us into new desires and behaviors, molding our consumption patterns to maximize long-term revenue extraction.](https://twitter.com/random_walker/status/1168841220535324672)"
 - [TCP ISN CPU Information Leak Protection - tirdad](https://forums.whonix.org/t/tcp-isn-cpu-information-leak-protection-tirdad/8552)
 - (pt-br) [Exclusivo: ViaQuatro expõe dados de mais de 10 mil usuários da Linha 4 do Metrô de SP](https://thehack.com.br/exclusivo-viaquatro-expoe-dados-de-mais-de-10-mil-usuarios-da-linha-4-do-metro-de-sp/)
-- [Propaganda, Censorship, and Surveillance are attributes of the same underlying aspect: Monopoly and Centralised Control.](https://joindiaspora.com/posts/7bfcf170eefc013863fa002590d8e506)
 - [Facebook Is Going After Its Critics in the Name of Privacy](https://www.wired.com/story/facebook-is-going-after-its-critics-in-the-name-of-privacy/)
 
 ### Brazil
