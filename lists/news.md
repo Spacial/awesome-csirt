@@ -244,7 +244,7 @@ Security news and articles, grouped by year (newest first). Year = section the i
 - [Sorry, your data can still be identified even if it’s anonymized](https://www.fastcompany.com/90278465/sorry-your-data-can-still-be-identified-even-its-anonymized)
 - [How I abused 2FA to maintain persistence after a password change](https://medium.com/@lukeberner/how-i-abused-2fa-to-maintain-persistence-after-a-password-change-google-microsoft-instagram-7e3f455b71a1)(Google, Microsoft, Instagram, Cloudflare, etc)
 - [UAE USED CYBER SUPER-WEAPON TO SPY ON IPHONES OF FOES](https://www.reuters.com/investigates/special-report/usa-spying-karma/)
-- [2019 Threat Detection Report](https://redcanary.com/resources/guides/threat-detection-report/) - Red Canary
+- [2019 Threat Detection Report](https://redcanary.com/resources/guides/threat-detection-report/): Red Canary
 - [Why Phone Numbers Stink As Identity Proof](https://krebsonsecurity.com/2019/03/why-phone-numbers-stink-as-identity-proof/)
 - [Protecting your online privacy is tough—but here's a start](https://qz.com/1525661/your-digital-identity-has-three-layers-and-you-can-only-protect-one-of-them/)
 - [Thoughts on personal data vs non-personal data](https://medium.com/@yaso/thoughts-on-personal-data-vs-non-personal-data-9d84addfe820)
@@ -359,7 +359,7 @@ Security news and articles, grouped by year (newest first). Year = section the i
 
 - [Scraping Russian Twitter Trolls With Python, Neo4j, and GraphQL](http://www.lyonwj.com/2017/11/12/scraping-russian-twitter-trolls-python-neo4j/)
 - [Schneier on Security](https://www.schneier.com/blog/archives/2017/04/shadow_brokers_.html)
-- [WHY THE LEFT-WING NEEDS A GUN CULTURE](https://diversityoftactics.org/2017/01/21/why-the-left-wing-needs-a-gun-culture/)  
+- [WHY THE LEFT-WING NEEDS A GUN CULTURE](https://diversityoftactics.org/2017/01/21/why-the-left-wing-needs-a-gun-culture/)
 
 ## 2016
 

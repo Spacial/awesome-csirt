@@ -30,10 +30,10 @@ SingCERT recommends some actions to protect yourself (with by product: protectin
 
 ## References
 
-- http://thehackernews.com/2017/10/iot-botnet-malware-attack.html
-- http://blog.netlab.360.com/iot_reaper-a-rappid-spreading-new-iot-botnet-en/
-- https://research.checkpoint.com/new-iot-botnet-storm-coming
-- https://www.drizgroup.com/driz_group_blog/reaper-iot-botnet-threatens-to-take-down-websites
+- [http://thehackernews.com/2017/10/iot-botnet-malware-attack.html](http://thehackernews.com/2017/10/iot-botnet-malware-attack.html)
+- [http://blog.netlab.360.com/iot_reaper-a-rappid-spreading-new-iot-botnet-en/](http://blog.netlab.360.com/iot_reaper-a-rappid-spreading-new-iot-botnet-en/)
+- [https://research.checkpoint.com/new-iot-botnet-storm-coming](https://research.checkpoint.com/new-iot-botnet-storm-coming)
+- [https://www.drizgroup.com/driz_group_blog/reaper-iot-botnet-threatens-to-take-down-websites](https://www.drizgroup.com/driz_group_blog/reaper-iot-botnet-threatens-to-take-down-websites)
 
 ## IOCs
 

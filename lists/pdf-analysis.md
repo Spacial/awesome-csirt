@@ -23,4 +23,4 @@
 * [4Discovery Tools](http://www.4discovery.com/our-tools/)
 * PDF Automation/Manipulation:
   * [Create and Modify PDF Files in Python](https://realpython.com/creating-modifying-pdf/#encrypting-and-decrypting-pdf-files-with-pypdf)
-  * [Distributed Steganography in PDF Files—Secrets Hidden in Modified Pages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7517136/)  
+  * [Distributed Steganography in PDF Files—Secrets Hidden in Modified Pages](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7517136/)
