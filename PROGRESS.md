@@ -6,7 +6,7 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 - [ ] [#50] Normalize item formatting across README.md and lists/
   - [x] Sweep README.md and lists/*.md for items not matching `- [Name](url): Short description.` — audited 2026-12-18
-  - [x] Fix truncated items (dangling `:`, missing links/descriptions) — done in PRs #60/#61: 37 ` - ` separators → `: `, 7 dangling `:` removed, 7 bare URLs linked, 12 corrupt/zero-width chars removed, MD009/MD012/MD047 whitespace cleaned. ~1270 items without descriptions kept as-is by decision
+  - [x] Fix truncated items (dangling colons, missing links/descriptions) — done in PRs #60/#61: 37 dash separators normalized to colon+space, 7 dangling colons removed, 7 bare URLs linked, 12 corrupt/zero-width chars removed, MD009/MD012/MD047 whitespace cleaned. ~1270 items without descriptions kept as-is by decision
   - [ ] Normalize list markers and nesting (whitespace-only changes)
   - [ ] Re-enable MD004/MD005/MD007 in `.markdownlint-cli2.jsonc` once conformant
 - [ ] [#51] Split README.md into topic pages under lists/
