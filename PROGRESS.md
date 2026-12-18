@@ -17,7 +17,7 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 ## Backlog
 
-- [ ] Fix typos: "colletion" → "collection", "preperation" → "preparation" (README.md, lists/cert-br.md)
+- [x] ~~Fix typos: "colletion" → "collection", "preperation" → "preparation"~~ — done in PR #54 (also fixes #48, #46, #35)
 - [ ] Mark historical/stale items (2018–2021 conference slides, old news) as such
 - [ ] Triage open "Dead external links report" issues (#47, #45, #40, #38, #32) and remove dead links
 - [ ] Close spam issues (#44, #43, #42)
