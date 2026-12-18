@@ -90,7 +90,7 @@ Local resources kept in this repository:
 - [Books](lists/books.md)
 - [Botnets](lists/botnets.md)
 - [Buffer 0verfl0w Links](lists/buffer-overflow.md)
-- [Great resource colletion by Cert.br](lists/cert-br.md)
+- [Great resource collection by Cert.br](lists/cert-br.md)
 - [CVEs and PoCs Resources](lists/cves-pocs.md)
 - [MISP](lists/misp.md)
 - [News](lists/news.md)
@@ -130,10 +130,10 @@ Local resources kept in this repository:
 
 - [OSWE](https://github.com/timip/OSWE): OSWE Preparation.
 - [AWAE/OSWE](https://github.com/ManhNho/AWAE-OSWE/): Preparation for coming AWAE Training.
-- [AWAE-PREP](https://github.com/wetw0rk/AWAE-PREP): This repository will serve as the "master" repo containing all trainings and tutorials done in preperation for OSWE in conjunction with the AWAE course. This repo will likely contain custom code by me and various courses.
+- [AWAE-PREP](https://github.com/wetw0rk/AWAE-PREP): This repository will serve as the "master" repo containing all trainings and tutorials done in preparation for OSWE in conjunction with the AWAE course. This repo will likely contain custom code by me and various courses.
 - [offsec_WE](https://github.com/sailay1996/offsec_WE): learning case to prepare OSWE
 - [AWAE-Preparation](https://github.com/M507/AWAE-Preparation): This repository will contain all trainings and tutorials I have done/read to prepare for OSWE / AWAE.
-- [From AWAE to OSWE: The Preperation Guide](https://hansesecure.de/2019/08/from-awae-to-oswe-the-preperation-guide/?lang=en)
+- [From AWAE to OSWE: The Preparation Guide](https://hansesecure.de/2019/08/from-awae-to-oswe-the-preperation-guide/?lang=en)
 - [Awesome Infosec](https://github.com/onlurking/awesome-infosec): A curated list of awesome infosec courses and training resources.
 - [Security Certification Progress Chart](https://twitter.com/Marmusha/status/1222810038898712576/photo/1)
 - [study material used for the 2018 CISSP exam](https://github.com/so87/CISSP-Study-Guide), [site](https://simonowens157.gitlab.io/cissp/)
@@ -1105,7 +1105,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 - [minizinh0-FUD](https://github.com/gnxbr/Fully-Undetectable-Techniques/): A Fully Undetectable Ransomware.
 - [Purple Fox Rootkit Now Propagates as a Worm](https://www.guardicore.com/labs/purple-fox-rootkit-now-propagates-as-a-worm/)
 - [How to analyze mobile malware: a Cabassous/FluBot Case study](https://blog.nviso.eu/2021/04/19/how-to-analyze-mobile-malware-a-cabassous-flubot-case-study/)
-- [Malware Analysis of a Password Stealer](https://www.youtube.com/watch?v=MaPXDCq-Gf4): n this video we dive into the analysis of Poulight malware, which is a .net based password stealer.
+- [Malware Analysis of a Password Stealer](https://www.youtube.com/watch?v=MaPXDCq-Gf4): In this video we dive into the analysis of Poulight malware, which is a .net based password stealer.
 - [Guildma](https://isc.sans.edu/forums/diary/Guildma+is+now+using+Finger+and+Signed+Binary+Proxy+Execution+to+evade+defenses/27482/)
 - [Darkside RaaS in Linux version](https://cybersecurity.att.com/blogs/labs-research/darkside-raas-in-linux-version)
 
@@ -1578,7 +1578,7 @@ I work as a malware analyst and like to share my knowledge.
 - [vba-obfuscator](https://github.com/bonnetn/vba-obfuscator): 2018 School project - PoC of malware code obfuscation in Word macros
 - [ProcessInjection](https://github.com/3xpl01tc0d3r/ProcessInjection): This program is designed to demonstrate various process injection techniques.
 - [Ten process injection techniques: A technical survey of common and trending process injection techniques](https://www.elastic.co/pt/blog/ten-process-injection-techniques-technical-survey-common-and-trending-process)
-- [shellcoding using env variables](https://www.offensivethink.com/inserting-shellcode-by-enviroment.html)
+- [shellcoding using env variables](https://www.offensivethink.com/inserting-shellcode-by-enviroment.html): note the "enviroment" typo is in the site's own URL.
 - [From a C project, through assembly, to shellcode](https://vxug.fakedoma.in/papers/VXUG/Exclusive/FromaCprojectthroughassemblytoshellcodeHasherezade.pdf)
 - [Writing and Compiling Shellcode in C](https://www.ired.team/offensive-security/code-injection-process-injection/writing-and-compiling-shellcode-in-c)
 - [Using ICMP to deliver shellcode](https://blog.romanrii.com/using-icmp-to-deliver-shellcode)
