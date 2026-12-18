@@ -1,4 +1,4 @@
-# Great resource colletion by [Cert.br](https://cert.br)
+# Great resource collection by [Cert.br](https://cert.br)
 
 ## Risk Management/Gerenciamento de Riscos
 
