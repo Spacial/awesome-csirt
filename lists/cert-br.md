@@ -2,7 +2,7 @@
 
 ## Risk Management/Gerenciamento de Riscos
 
-* [Gerenciamento de Risco Cibernético](http://minutodaseguranca.blog.br/gerenciamento-de-risco-de-seguranca-cibernetica/) (pt-br)
+- [Gerenciamento de Risco Cibernético](http://minutodaseguranca.blog.br/gerenciamento-de-risco-de-seguranca-cibernetica/) (pt-br)
 
 ## Incident Management Process Model
 
@@ -455,13 +455,13 @@ The project aim is to help others starting a CSIRT or Alerting Service by:
 
 ### CSIRT Case Classification (Example for enterprise CSIRT)
 
-* Gavin Reid (Cisco Systems), Dustin Schieber, Ivo Peixinho (CAIS/RNP)
+- Gavin Reid (Cisco Systems), Dustin Schieber, Ivo Peixinho (CAIS/RNP)
 
 It is critical that the CSIRT provide consistent and timely response to the customer, and that sensitive information is handled properly. This document provides the guidelines needed for CSIRT Incident Managers (IM) to classify the case category, criticality level, and sensitivity level for each CSIRT case. This information will be entered into the Incident Tracking System (ITS) when a case is created. Consistent case classification is required for the CSIRT to provide accurate reporting to management on a regular basis. In addition, the classifications will provide CSIRT IM’s with proper case handling procedures and will form the basis of SLA’s between the CSIRT and other Company departments.
 
 ### CSIRT Setting up Guide
 
-* European Network and Information Security Agency – Enisa
+- European Network and Information Security Agency – Enisa
 
 The document at hand describes the process of setting up a Computer Security and Incident Response Team (CSIRT) from all relevant perspectives like business management, process management and technical perspective. This document implements two of the deliverables described in ENISAs Working Programme 2006, chapter 5.1:
 
