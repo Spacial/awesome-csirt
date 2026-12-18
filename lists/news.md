@@ -370,7 +370,6 @@ Security news and articles, grouped by year (newest first). Year = section the i
 
 ## 2014
 
-
 ## 2013
 
 - [The Linux Backdoor Attempt of 2003](https://freedom-to-tinker.com/2013/10/09/the-linux-backdoor-attempt-of-2003/)
