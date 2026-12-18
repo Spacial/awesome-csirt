@@ -260,7 +260,6 @@ Local resources kept in this repository:
 
 ---
 
-
 ### Sources
 
 Some good places to visit:
@@ -376,7 +375,6 @@ Some good places to visit:
 - [Open Security Controls Assessment Language (OSCAL)](https://github.com/usnistgov/OSCAL): NIST is developing the Open Security Controls Assessment Language (OSCAL), a set of hierarchical, XML-, JSON-, and YAML-based formats that provide a standardized representations of information pertaining to the publication, implementation, and assessment of security controls.
 
 ### Patching
-
 
 ## Threat Intelligence
 

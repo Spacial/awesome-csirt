@@ -52,7 +52,6 @@ Some CVEs PoCs repos on github or internet.
 
 ## Solaris
 
-
 ## Windows
 
 - Office: [CVE-2017-0199](https://github.com/bhdresh/CVE-2017-0199)

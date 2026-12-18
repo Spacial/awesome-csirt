@@ -16,16 +16,13 @@ Resources That Can Help
 
 ## Additional Resources
 
-
 http://www.ietf.org/rfc/rfc2196.txt
 
 http://www.ietf.org/rfc/rfc2350.txt
 
 http://www.ietf.org/rfc/rfc2828.txt
 
-
 Website: ENISA
-
 
 Situational Awareness: Team Cmyru
 
@@ -40,7 +37,6 @@ Situational Awareness: ShadowServer -2
 
 http://www.shadowserver.org/wiki
 Situational Awareness: CERT .br
-
 
 http://honeytarg.cert.br/honeypots/stats/flows/current/
 
@@ -72,15 +68,12 @@ What Is a Windows-Based Rootkit?
 
 http://www.f-secure.com/en_EMEA-Labs/virus-encyclopedia/encyclopedia/rootkit.html
 
-
 http://technet.microsoft.com/en-us/sysinternals/bb897445.aspx
 
 http://www.eweek.com/c/a/Security/Whens-a-Rootkit-Not-a-Roorkit-In-Search-of-Definitions/
 Functions of a Windows-Based Rootkit
 
-
 Recent Trends
-
 
 http://nakedsecurity.sophos.com/2013/01/16/technical-paper-black-hole-2/
 
@@ -114,7 +107,6 @@ How Botnets are Operated-4
 http://waste.sourceforce.net/.
 Preparing for DDoS Attacks
 
-
 http://www.team-cymru.org/Services/Bogons/
 
 http://www.sans.org/dosstep/
@@ -140,9 +132,7 @@ Sandboxes
 
 http://mwanalysis.org/
 
-
 http://www.virustotal.com/
-
 
 http://fileadvisor.bit9.com/services/search.aspx
 Debuggers
@@ -186,7 +176,6 @@ Technical Vulnerability Analysis Goals
 https://www.securecoding.cert.org/confluence/display/seccode/CERT+Secure+Coding+Standards
 Technical Vulnerability Handling Process*
 
-
 http://www.kb.cert.org/vuls/
 Vulnerability Handling Resources
 
@@ -217,7 +206,6 @@ http://cce.mitre.org/
 
 http://cpe.mitre.org/
 
-
 http://oval.mitre.org/
 
 http://www.first.org/cvss/
@@ -228,31 +216,23 @@ Problems with Current Scoring
 
 Common Vulnerability Scoring System
 
-
 How Does CVSS Work
 
 Key Points
 
-
 Determining What to Publish
 
-
 Methods for Publication
-
 
 http://www.antispam.br/
 
 http://www.sans.org
 
-
 http://www.cert.org/csirts/csirt-staffing.html
-
 
 http://www.cl.cam.ac.uk/~mgk25/iso-time.html
 
-
 http://www.bestpractical.com/rtir/
-
 
 http://www.terena.org/activities/tf-csirt/iodef/
 
@@ -264,16 +244,13 @@ http://aircert.sourceforge.net/
 
 http://tools.netsa.cert.org/silk/
 
-
 http://lists.grok.org.uk/full-disclosure-charter.html
 
 http://archives.neohapsis.com/
 
-
 http://www.infosyssec.org/
 
 http://www.first.org/resources/guides/csirt_case_classification.html
-
 
 http://csrc.nist.gov/publications/PubsSPs.html
 
@@ -281,12 +258,9 @@ http://www.porcupine.org/forensics/tct.html
 
 http://www.sleuthkit.org/
 
-
 http://www.forensics.intl.com/safeback.html
 
-
 http://www.forensics-intl.com/
-
 
 www.us-cert,gov
 
@@ -296,9 +270,7 @@ http://www.sans.org/resources/top5_logreports.pdf
 
 chuvakin.org
 
-
 http://www.caida.org/tools/utilities/flowscan/
-
 
 http://www.cert.org/flocon/
 
@@ -306,11 +278,9 @@ http://www.doxpara.com/DMK_BO2K8.ppt
 
 http://dns.measurement-factory.com/surveys/openresolvers.html
 
-
 http://dns.measurement-factory.com/tools/third-party-validation-tools/
 
 http://www.icann.org/committees/security/dns-ddos-advisory-31mar06.pdf
-
 
 http://www.verising.com/static/037903.pdf
 
@@ -320,7 +290,6 @@ http://www.dns-oarc.net/
 
 http://dns.measurement-factory.com/
 
-
 http://www.trusted-introducer.nl/
 
 http://www.ietf.org/rfc/rfc954.txt
@@ -329,7 +298,6 @@ http://www.internic.net/regist.html
 
 http://www.arin.net/whois/
 
-
 http://www.ripe.net/whois
 
 whois.educause.net
@@ -337,7 +305,6 @@ whois.educause.net
 http://whois.educause.net/
 
 http://www.nic.mil/*
-
 
 http://apnic.net/apnic-info/search
 
@@ -355,11 +322,9 @@ http://whois.iana.org/
 
 http://www.iana.org/domains/root/db
 
-
 http://www.internic.net/whois.html
 
 http://registrar.verisign-grs.com/whois/
-
 
 http://team-cymru.org/Services/ip-to-asn.html
 
@@ -371,24 +336,17 @@ http://www.ietf.org/rfc/rfc5321.txt
 
 http://www.unicom.com/sw/rlytest/
 
-
 http://www.cert.org/tech_tips/email_spoofing.html
-
 
 http://www.cauce.org/
 
-
 http://abuse.net/
-
 
 http://spamlinks.net/stats.htm
 
-
 http://spamcop.net/
 
-
 http://www.spamlaws.com/
-
 
 http://www.cert.org/
 
@@ -398,9 +356,7 @@ http://www.wombatsecurity.com/antiphishingphil
 
 http://www.wombatsecurity.com/antiphishingphyllis
 
-
 http://www.antiphishing.org/
-
 
 http://www.secureworks.com/research/pushdo/?threat=pushdo
 
@@ -408,11 +364,9 @@ http://www.internetidentity.com/blog/operation-ababil-brobot-ddos-attacks/
 
 http://blog.trendmicro.com/trendlabs-security-intelligence/exploiting-vulnerabilities-the-other-side-of-mobile-threats
 
-
 http://blog.trendmicro.com/trenlabs-security-intelligence/the-reality-of-browser-based-botnets/
 
 http://issviews.com/blog/warning-aidra-the-next-step-up-from-the-hydra-botnet/
-
 
 https://www.virustotal.com
 
@@ -422,9 +376,7 @@ http://www.team-cymru.org/Services/MHR/
 
 http://www.urlvoid.com
 
-
 http://www.cuckoosandbox.org/
-
 
 http://education.apwg.org/r/en/index.htm
 
@@ -446,11 +398,9 @@ www.delegaciavirtual.pa.gov.br
 
 Sandbox
 
-
 https://www.cuckoosandbox.org
 
 https://www.detux.org/
-
 
 https://www.joesecurity.org/joe-sandbox-ultimate
 
@@ -470,9 +420,7 @@ https://www.team-cymru.org/
 
 https://www.bluecoat.com/products-and-solutions/malware-analysis
 
-
 https://www.lastline.com/platform/analyst#hosted
-
 
 ## CheatSheets
 
@@ -486,7 +434,6 @@ https://github.com/certtools/intelmq
 
 ## Referências
 
-
 https://zeltser.com/cheat-sheets/
 
 https://zeltser.com/remnux-malware-analysis-tips/
@@ -494,7 +441,6 @@ https://zeltser.com/remnux-malware-analysis-tips/
 https://zeltser.com/security-incident-log-review-checklist/
 
 Links
-
 
 ## CERT-in-a-box
 
