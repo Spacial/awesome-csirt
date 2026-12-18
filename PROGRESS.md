@@ -19,9 +19,10 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 - [x] ~~Fix typos: "colletion" → "collection", "preperation" → "preparation"~~ — done in PR #54 (also fixes #48, #46, #35)
 - [ ] Mark historical/stale items (2018–2021 conference slides, old news) as such
-- [ ] Close spam issues (#44, #43, #42) — blocked: PAT lacks issue-write permission
 
 ## Done
+
+- [x] Close spam issues (#44, #43, #42) and report #47 — closed manually by owner 2026-12-18 (PAT lacks issue-write permission)
 
 - [x] Triage "Dead external links report" issues (#47, #45, #40, #38, #32) and remove dead links — done 2026-12-18 in PRs #55/#56/#57: 506 dead entries removed (all re-verified locally; soft failures like 403/429 kept), 11 duplicates cleaned, full-repo sweep of 4,169 URLs confirms 2,372 live. Supersedes reports #32–#45; #47 can be closed manually.
 - [x] Fix typos: "colletion" → "collection", "preperation" → "preparation" — done in PR #54 (also fixes #48, #46, #35)
