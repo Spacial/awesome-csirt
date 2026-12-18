@@ -3333,18 +3333,18 @@ Curated list of public penetration test reports released by several consulting f
 
 #### Search Engines
 
-  - [censys.io](https://censys.io)
-    - [TriOp](https://untrustednetwork.net/en/triop/): Tool for quickly gathering statistical information from Shodan.io [repo](https://github.com/NettleSec/TriOp)
-  - [viz.greynoise.io](https://viz.greynoise.io)
-  - [zoomeye.org](https://zoomeye.org)
-  - [wigle.net](https://wigle.net)
-  - [publicwww.com](https://publicwww.com)
-  - [hunter.io](https://hunter.io)
-  - [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
-  - [haveibeenpwned.com](https://haveibeenpwned.com)
-  - [haveibeenEMOTET](https://www.haveibeenemotet.com/)
-  - [thispersondoesnotexist.com](https://thispersondoesnotexist.com)
-  - [osintframework.com](https://osintframework.com)
+- [censys.io](https://censys.io)
+  - [TriOp](https://untrustednetwork.net/en/triop/): Tool for quickly gathering statistical information from Shodan.io [repo](https://github.com/NettleSec/TriOp)
+- [viz.greynoise.io](https://viz.greynoise.io)
+- [zoomeye.org](https://zoomeye.org)
+- [wigle.net](https://wigle.net)
+- [publicwww.com](https://publicwww.com)
+- [hunter.io](https://hunter.io)
+- [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+- [haveibeenpwned.com](https://haveibeenpwned.com)
+- [haveibeenEMOTET](https://www.haveibeenemotet.com/)
+- [thispersondoesnotexist.com](https://thispersondoesnotexist.com)
+- [osintframework.com](https://osintframework.com)
   - [NAPALM FTP Indexer](https://www.searchftps.net/) lets you search and download files located on public FTP servers. The most advanced FTP Search Engine service maintained by members.
 - [Shodan](https://www.shodan.io/): is the world's first search engine for Internet-connected devices. [Shodan 2000](https://2000.shodan.io/)
 - [CriminalIP](https://www.criminalip.io/): Criminal IP is a specialized Cyber Threat Intelligence (CTI) search engine that allows users to search for various security-related information such as malicious IP addresses, domains, banners, etc. It can be widely integrated
