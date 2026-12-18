@@ -1,6 +1,6 @@
 # CSIRT [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-**Please contribute through pull requests ;)** See [CONTRIBUTING](CONTRIBUTING.md).
+**Please contribute through pull requests ;)** See [CONTRIBUTING](CONTRIBUTING.md). Repo tasks are tracked in [PROGRESS](PROGRESS.md).
 
 Another great list: [awesome-incident-response](https://github.com/meirwah/awesome-incident-response)
 
