@@ -344,6 +344,7 @@ Some good places to visit:
 - [SHA-1 is a Shambles](https://sha-mbles.github.io/): First Chosen-Prefix Collision on SHA-1 and Application to the PGP Web of Trust
 - [Sha256 Algorithm Explained](https://sha256algorithm.com/) [code](https://github.com/dmarman/sha256algorithm)
 - [SMHasher](https://github.com/rurban/smhasher/) is a test suite designed to test the distribution, collision, and performance properties of non-cryptographic hash functions. [another repo](https://github.com/aappleby/smhasher)
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify): Offline SHA-256, Ed25519, and SLH-DSA release manifest generator and symlink-safe evidence bundle verifier.
 
 ### Risk Assessment and Vulnerability Management
 
