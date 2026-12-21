@@ -20,7 +20,8 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 ## Backlog
 
-- [x] ~~Fix typos: "colletion" → "collection", "preperation" → "preparation"~~ — done in PR #54 (also fixes #48, #46, #35)
+- [x] Triage old issues/PRs (#17–#49) — done 2026-12-21: spam #21/#15 identified (await manual close), superseded lychee reports identified, PRs #66/#68 closed as self-promo on moved sections
+- [x] Fix hard-dead links from report #69 — done 2026-12-21 via PR #71: 15 entries (404/410) replaced with verified Wayback snapshots or live URLs; soft failures (403/429/5xx) kept per #50 policy. #69 awaits manual close
 - [ ] Mark historical/stale items (2018–2021 conference slides, old news) as such
 
 ## Done
