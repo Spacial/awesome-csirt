@@ -4,19 +4,19 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 ## Current
 
-- [ ] [#50] Normalize item formatting across README.md and lists/
+- [ ] [#50] Normalize item formatting across README.md and lists/ — work done, pending manual close
   - [x] Sweep README.md and lists/*.md for items not matching `- [Name](url): Short description.` — audited 2026-12-18
   - [x] Fix truncated items (dangling colons, missing links/descriptions) — done in PRs #60/#61: 37 dash separators normalized to colon+space, 7 dangling colons removed, 7 bare URLs linked, 12 corrupt/zero-width chars removed, MD009/MD012/MD047 whitespace cleaned. ~1270 items without descriptions kept as-is by decision
   - [x] Normalize list markers and nesting (whitespace-only changes) — PR #64: `*`→`-` in 5 lists files, 1-space/stray indents fixed, orphaned and gap-indented sublists flattened
   - [x] Re-enable MD004/MD005/MD007 in `.markdownlint-cli2.jsonc` once conformant — done in PR #64; CI green at e120612
-  - [ ] Close #50 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
 - [x] [#52] Open CONTRIBUTING section in Contents — created `CONTRIBUTING.md` (fixes broken intro link) + `## Contributing` section with TOC entry
-  - [ ] Close #52 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
-- [ ] [#51] Split README.md into topic pages under lists/
+- [ ] [#51] Split README.md into topic pages under lists/ — merged 2026-12-21 via PR #70
   - [x] Audit top-level sections and item counts — audited 2026-12-21: 2,437 items / ~3.4k lines. Split candidates by size: Platforms(520, Windows:361), Malware/RE(304), Vulns&Exploitation(227), Defense(254), Offensive(251), Threat Intel(153), Tools(153), Getting Started(127 — keep per issue), Detection(92), Misc(88), Forensics(77), Hardware/ICS(64), IR(54), Practice(41)
   - [x] Move largest sections to `lists/<topic>.md` — all 13 top-level sections split at once (incident-response, threat-intelligence, detection-monitoring, digital-forensics, malware-analysis, vulnerabilities-exploitation, offensive-security, platforms, hardware-ics-radio, defense-secure-development, tools, practice, miscellaneous); README 3.5k → 250 lines; Getting Started kept in README per issue
   - [x] Update Contents/TOC and Repository Files index — TOC trimmed to kept sections; Topic Lists index now lists all 26 pages
   - [x] Fix anchor links into README.md in the same PR — `[Cloudfail tool](#cloud)` (Tools) → `platforms.md#cloud`; relative links inside lists/ fixed (`lists/botnets.md` → `botnets.md` etc.)
+  - [x] Fix markdownlint MD001/MD025 — added `# Title` H1 to the 13 new pages, normalized heading levels, fixed inherited `#######` headings (platforms.md Mimikatz, defense-secure-development.md REST); CI green at dfcd4e4
+  - [ ] Close #51 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
 
 ## Backlog
 
@@ -26,6 +26,8 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 ## Done
 
 - [x] Close spam issues (#44, #43, #42) and report #47 — closed manually by owner 2026-12-18 (PAT lacks issue-write permission)
+
+- [x] [#52] Open CONTRIBUTING section in Contents — closed manually by maintainer 2026-12-21
 
 - [x] Triage "Dead external links report" issues (#47, #45, #40, #38, #32) and remove dead links — done 2026-12-18 in PRs #55/#56/#57: 506 dead entries removed (all re-verified locally; soft failures like 403/429 kept), 11 duplicates cleaned, full-repo sweep of 4,169 URLs confirms 2,372 live. Supersedes reports #32–#45; #47 can be closed manually.
 - [x] Fix typos: "colletion" → "collection", "preperation" → "preparation" — done in PR #54 (also fixes #48, #46, #35)
