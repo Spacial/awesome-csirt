@@ -70,8 +70,7 @@ http://www.f-secure.com/en_EMEA-Labs/virus-encyclopedia/encyclopedia/rootkit.htm
 
 http://technet.microsoft.com/en-us/sysinternals/bb897445.aspx
 
-http://www.eweek.com/c/a/Security/Whens-a-Rootkit-Not-a-Roorkit-In-Search-of-Definitions/
-Functions of a Windows-Based Rootkit
+[When's a Rootkit Not a Roorkit? In Search of Definitions](http://web.archive.org/web/2024/http://www.eweek.com/c/a/Security/Whens-a-Rootkit-Not-a-Roorkit-In-Search-of-Definitions/) - Functions of a Windows-Based Rootkit
 
 Recent Trends
 
@@ -342,7 +341,7 @@ http://www.cauce.org/
 
 http://abuse.net/
 
-http://spamlinks.net/stats.htm
+[SpamLINKS Spam Statistics](http://spamlinks.net/stats.htm)
 
 http://spamcop.net/
 
@@ -378,7 +377,7 @@ http://www.urlvoid.com
 
 http://www.cuckoosandbox.org/
 
-http://education.apwg.org/r/en/index.htm
+http://education.apwg.org/
 
 http://cleanbytes.net/malware-online-scanners
 
