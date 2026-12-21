@@ -1,6 +1,6 @@
 # Miscellaneous
 
-### General
+## General
 
 - [Explain Shell](https://explainshell.com)
 - [A tcpdump Tutorial and Primer with Examples](https://danielmiessler.com/study/tcpdump/)
@@ -54,7 +54,7 @@
 - [Institute for Security and Technology](https://securityandtechnology.org/about-ist/): builds solutions to enhance the security of the global commons. Our goal is to provide the tools and insights needed for companies and governments to outpace emerging global security threats. Our non-traditional approach has a bias towards action, as we build trust across domains, provide unprecedented access, and deliver and implement solutions.
 - [NCSI](https://ncsi.ega.ee/): The National Cyber Security Index is a global index, which measures the preparedness of countries to prevent cyber threats and manage cyber incidents.
 
-### Fun
+## Fun
 
 - [Spoilerwall introduces a brand new concept in the field of network hardening](https://github.com/infobyte/spoilerwall)
 - [abusing github commit history for the lulz](https://github.com/gelstudios/gitfiti)

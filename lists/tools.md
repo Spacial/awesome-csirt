@@ -1,6 +1,6 @@
 # Tools
 
-### General Tools
+## General Tools
 
 - [Network Security Monitoring on Raspberry Pi type devices](https://github.com/TravisFSmith/SweetSecurity)
 - [A secure, shared workspace for secrets](https://github.com/manifoldco/torus-cli)
@@ -111,7 +111,7 @@
 - [Detect It Easy](https://github.com/horsicq/Detect-It-Easy): Program for determining types of files for Windows, Linux and MacOS. [DIE Engine](https://github.com/horsicq/DIE-engine)
 - [Ronin](https://ronin-rb.dev/) is a free and Open Source Ruby toolkit for security research and development. Ronin contains many different CLI commands and Ruby libraries for a variety of security tasks, such as encoding/decoding data, filter IPs/hosts/URLs, querying ASNs, querying DNS, HTTP, scanning for web vulnerabilities, spidering websites, install 3rd party repositories of exploits and/or payloads, run exploits, write new exploits, managing local databases, fuzzing data, and much more.
 
-#### Note-taking
+### Note-taking
 
 - [Awesome note-taking apps for hackers !](https://github.com/nil0x42/awesome-hacker-note-taking)
 - [SwiftnessX](https://github.com/ehrishirajsharma/SwiftnessX): A cross-platform note-taking & target-tracking app for penetration testers.
@@ -123,23 +123,23 @@
 - [helix](https://github.com/helix-editor/helix): A post-modern modal text editor.
 - [Compare AsciiDoc and Markdown](https://docs.asciidoctor.org/asciidoc/latest/asciidoc-vs-markdown/)
 
-#### Kali
+### Kali
 
 - [hurl](https://github.com/fnord0/hURL): hexadecimal & URL encoder + decoder. [Package Description](https://tools.kali.org/web-applications/hurl): hURL is a small utility that can encode and decode between multiple formats.
 - [Kali Tools](https://www.kali.org//tools/)
 
-#### IP Reputation
+### IP Reputation
 
 - [IP Reputation Check](https://www.ipqualityscore.com/ip-reputation-check)
 - [IP & Domain Reputation Center](https://talosintelligence.com/reputation_center/)
 
-#### Shell tools
+### Shell tools
 
 - [Python-Scripts](https://github.com/bing0o/Python-Scripts): some scripts for penetration testing.
 - [SubEnum](https://github.com/bing0o/SubEnum): bash script for Subdomain Enumeration
 - [password-store](https://git.zx2c4.com/password-store/): Simple password manager using gpg and ordinary unix directories.
 
-#### Search Engines
+### Search Engines
 
 - [censys.io](https://censys.io)
   - [TriOp](https://untrustednetwork.net/en/triop/): Tool for quickly gathering statistical information from Shodan.io [repo](https://github.com/NettleSec/TriOp)
@@ -157,7 +157,7 @@
 - [Shodan](https://www.shodan.io/): is the world's first search engine for Internet-connected devices. [Shodan 2000](https://2000.shodan.io/)
 - [CriminalIP](https://www.criminalip.io/): Criminal IP is a specialized Cyber Threat Intelligence (CTI) search engine that allows users to search for various security-related information such as malicious IP addresses, domains, banners, etc. It can be widely integrated
 
-#### VPN
+### VPN
 
 - [jigsaw project](https://jigsaw.google.com/vision/) by Alphabet/Google. [Outline](https://github.com/Jigsaw-Code/outline-server): VPN Server.
 - [SSHuttle](https://github.com/sshuttle/sshuttle): Transparent proxy server that works as a poor man's VPN. Forwards over ssh. Doesn't require admin. Works with Linux and MacOS. Supports DNS tunneling.
@@ -171,7 +171,7 @@
 - [AirVPN](https://airvpn.org/) A VPN based on OpenVPN and operated by activists and hacktivists in defence of net neutrality, privacy and against censorship.
 - [Build your own private WireGuard VPN with PiVPN](https://www.jeffgeerling.com/blog/2023/build-your-own-private-wireguard-vpn-pivpn).
 
-#### Secure Sharing
+### Secure Sharing
 
 - [Cryptomator](https://cryptomator.org/): Multi-platform transparent client-side encryption of your files in the cloud. [code](https://github.com/cryptomator/cryptomator)
 - [VeraCrypt](https://www.veracrypt.fr/en/Home.html): is a free open source disk encryption software for Windows, Mac OSX and Linux.

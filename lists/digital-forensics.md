@@ -1,6 +1,6 @@
 # Digital Forensics
 
-### Forensics
+## Forensics
 
 - [O-Saft](https://github.com/OWASP/O-Saft):  OWASP SSL advanced forensic tool
 - [PcapXray](https://github.com/Srinivas11789/PcapXray): A Network Forensics Tool - To visualize a Packet Capture offline as a Network Diagram including device identification, highlight important communication and file extraction
@@ -48,7 +48,7 @@
 - [LeechCore](https://github.com/ufrisk/LeechCore): Physical Memory Acquisition Library & The LeechAgent Remote Memory Acquisition Agent.
 - [PCILeech](https://github.com/ufrisk/pcileech): Direct Memory Access (DMA) Attack Software.
 
-#### PDF
+### PDF
 
 - [PDF Tools](https://blog.didierstevens.com/programs/pdf-tools/)
 - [peepdf](https://github.com/jesparza/peepdf): Powerful Python tool to analyze PDF documents.
@@ -61,20 +61,20 @@
 - [Insecure Features in PDFs.](https://twitter.com/CheariX/status/1351090293752389634) [gs strings bug](https://git.ghostscript.com/?p=ghostpdl.git;a=commitdiff;h=a9bd3dec9fde) [article](https://web-in-security.blogspot.com/2021/01/insecure-features-in-pdfs.html)
 - [Shadow Attacks … the smallest attack vector ever](https://web-in-security.blogspot.com/2021/10/shadow-attacks-smallest-attack-vector.html)
 
-#### Email Headers
+### Email Headers
 
 - [Configuring MTA-STS and TLS Reporting For Your Domain](https://isc.sans.edu/forums/diary/Configuring+MTASTS+and+TLS+Reporting+For+Your+Domain/24840/)
 - [Google Admin Toolbox](https://toolbox.googleapps.com/apps/messageheader/analyzeheader)
 - [Azure Message Header Analyzer](https://mha.azurewebsites.net/)
 
-#### Distros
+### Distros
 
 - [CAINE](https://www.caine-live.net/): Computer Aided INvestigative Environment. Is an Italian GNU/Linux live distribution created as a Digital Forensics project.
 - [e-Fense Helix 3](https://www.e-fense.com/store/index.php?_a=viewProd&productId=11)
 - [black arch](https://blackarch.org/): An ArchLinux based distribution for penetration testers and security researchers.
 - [List of Live Distributions for Computer Forensics](https://resources.infosecinstitute.com/category/computerforensics/introduction/free-open-source-tools/overview-of-computer-forensics-linux-distributions/)
 
-#### Volatility
+### Volatility
 
 - [volatility](https://github.com/volatilityfoundation/volatility): An advanced memory forensics framework
 - [Volatility profiles for Linux and Mac OS X](https://github.com/volatilityfoundation/profiles)
@@ -86,7 +86,7 @@
 - [First steps to volatile memory analysis](https://medium.com/@zemelusa/first-steps-to-volatile-memory-analysis-dcbd4d2d56a1)
 - [MemLabs](https://github.com/stuxnet999/MemLabs): Educational, CTF-styled labs for individuals interested in Memory Forensics.
 
-### Steganography
+## Steganography
 
 - [A list of useful tools and resources](https://0xrick.github.io/lists/stego/).
 - [steghide](https://github.com/StefanoDeVuono/steghide): is a steganography program that is able to hide data in various kinds of image- and audio-files.

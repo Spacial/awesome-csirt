@@ -1,6 +1,6 @@
 # Offensive Security
 
-### Pentesting
+## Pentesting
 
 - [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest): A collection of awesome penetration testing resources, tools and other shiny things.
 - [Seclists](https://github.com/danielmiessler/SecLists) is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place.
@@ -116,7 +116,7 @@
 - [EMBA](https://github.com/e-m-b-a/emba): The security analyzer for embedded device firmware.
 - [OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim): My experiments in weaponizing Nim.
 
-#### Reconnaissance
+### Reconnaissance
 
 - [Automated Reconnaissance Pipeline](https://github.com/epi052/recon-pipeline): An automated target reconnaissance pipeline.
 - [subfinder](https://github.com/projectdiscovery/subfinder) is a subdomain discovery tool that discovers valid subdomains for websites. Designed as a passive framework to be useful for bug bounties and safe for penetration testing.
@@ -125,7 +125,7 @@
 - [degoogle](https://github.com/deepseagirl/degoogle): search Google and extract results directly. skip all the click-through links and other sketchiness.
 - [Investigator](https://github.com/abhijithb200/investigator): An online handy-recon tool.
 
-#### Enumeration
+### Enumeration
 
 - [linux-smart-enumeration](https://github.com/diego-treitos/linux-smart-enumeration): Linux enumeration tool for pentesting and CTFs with verbosity levels
 - [Ethical Hacking Course: Enumeration Theory](http://gotowebsecurity.com/ethical-hacking-course-enumeration-theory/)
@@ -169,7 +169,7 @@
 - [TireFire](https://github.com/CoolHandSquid/TireFire): Automate the scanning and enumeration of machines externally while maintaining complete control over scans shot to the target. Comfortable GUI-ish platform. Great for OSCP/HTB type Machines as well as penetration testing.
 - [OS Fingerprinting using NTP](https://isc.sans.edu/diary/29394)
 
-#### Reporting
+### Reporting
 
 - [public-pentesting-reports](https://github.com/juliocesarfort/public-pentesting-reports).
 Curated list of public penetration test reports released by several consulting firms and academic security groups
@@ -182,7 +182,7 @@ Curated list of public penetration test reports released by several consulting f
 - [Offensive Security Exam Report Template in Markdown](https://github.com/noraj/OSCP-Exam-Report-Template-Markdown): Markdown Templates for Offensive Security OSCP, OSWE, OSCE, OSEE, OSWP exam report.
 - [A List of Post-mortems!](https://github.com/danluu/post-mortems): A collection of postmortems. Sorry for the delay in merging PRs!
 
-### Red Team
+## Red Team
 
 - [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming)
 - [DumpsterFire](https://github.com/TryCatchHCF/DumpsterFire): "Security Incidents In A Box!" A modular, menu-driven, cross-platform tool for building customized, time-delayed, distributed security events. Easily create custom event chains for Blue Team drills and sensor / alert mapping. Red Teams can create decoy incidents, distractions, and lures to support and scale their operations. Build event sequences ("narratives") to simulate realistic scenarios and generate corresponding network and filesystem artifacts.
@@ -226,7 +226,7 @@ Curated list of public penetration test reports released by several consulting f
 - [Mortar Loader](https://github.com/0xsp-SRD/mortar): evasion technique to defeat and divert detection and prevention of security products (AV/EDR/XDR).
 - [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools): Tools and Techniques for Red Team / Penetration Testing.
 
-#### Command & Control (C2)
+### Command & Control (C2)
 
 - Cobalt Strike:
   - [Cobalt Strike](https://www.cobaltstrike.com/): is software for Adversary Simulations and Red Team Operations. 4.2 [release notes](https://blog.cobaltstrike.com/2020/11/06/cobalt-strike-4-2-everything-but-the-kitchen-sink/)
@@ -249,13 +249,13 @@ Curated list of public penetration test reports released by several consulting f
 - [THIRD STEP IN SETTING UP C2 ENVIRONMENT. USING SOCAT AS FRONT TO MERLIN. COMMAND AND CONTROL MY WAY.](https://blogg.invid.eu/2021/12/03/third-step-in-setting-up-c2-environment-using-socat-as-front-to-merlin-command-and-control-my-way-c2_matrix-merlin_c2-pentest-pentesting-redteam-infosec/)
 - [面向iOS攻击的beacon生成](https://gloxec.github.io/CrossC2/zh_cn/usage/iOS.html): command & control on iOS
 
-### Frameworks
+## Frameworks
 
 - [Inject code into running Python processes](https://github.com/lmacken/pyrasite)
 - [malspider](https://github.com/ciscocsirt/malspider): Malspider is a web spidering framework that detects characteristics of web compromises.
 - [AIL-framework](https://github.com/CIRCL/AIL-framework): AIL framework - [Analysis Information Leak framework](https://github.com/ail-project/ail-framework):
 
-### Exfiltration
+## Exfiltration
 
 - [DKMC - Dont kill my cat](https://github.com/Mr-Un1k0d3r/DKMC): Malicious payload evasion tool
 - [Tunna](https://github.com/SECFORCE/Tunna) is a set of tools which will wrap and tunnel any TCP communication over HTTP. It can be used to bypass network restrictions in fully firewalled environments.
@@ -306,7 +306,7 @@ Curated list of public penetration test reports released by several consulting f
 - [It's not a forgotten legacy code, it's recidivism](https://twitter.com/0gtweet/status/1386598361919332353): tpmtool drivetracing.
 - [Python Keylogger Using Mailtrap.io](https://isc.sans.edu/diary/Python%20Keylogger%20Using%20Mailtrap.io/30512)
 
-### Phishing
+## Phishing
 
 - [Phishing on Twitter](https://github.com/omergunal/PoT)
 - [evilginx2](https://github.com/kgretzky/evilginx2): Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication.
@@ -324,7 +324,7 @@ Curated list of public penetration test reports released by several consulting f
 - [Widespread credential phishing campaign abuses open redirector links](https://www.microsoft.com/security/blog/2021/08/26/widespread-credential-phishing-campaign-abuses-open-redirector-links/)
 - [ThePhish](https://github.com/emalderson/ThePhish): an automated phishing email analysis tool
 
-### Social Engineering
+## Social Engineering
 
 - [Cartero](https://github.com/Section9Labs/Cartero/): Social Engineering Framework
 - [The Basics of Social Engineering](https://www.youtube.com/watch?v=tCRT3QFzwm8&feature=youtu.be) by Chris Pritchard on DEF CON 27. Books suggested:

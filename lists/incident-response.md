@@ -1,6 +1,6 @@
 # Incident Response & Coordination
 
-### Incident Response
+## Incident Response
 
 - [Applying DevOps Principles in Incident Response](https://insights.sei.cmu.edu/devops/2015/09/applying-devops-principles-in-incident-response.html)
 - [Pagerduty Incident Response](https://response.pagerduty.com/): This documentation covers parts of the PagerDuty Incident Response process.
@@ -35,13 +35,13 @@
 - [Open CSIRT Foundation](https://opencsirt.org/): [SIM v3 Model](http://opencsirt.org/wp-content/uploads/2019/12/SIM3-mkXVIIIc.pdf) and [SIM3 Self Assessment](https://sim3-check.opencsirt.org).
 - [OpenEX](https://www.openex.io/en/): Crisis drills planning platform. [repo](https://github.com/OpenEx-Platform/openex)
 
-### Hashing
+## Hashing
 
 - [SHA-1 is a Shambles](https://sha-mbles.github.io/): First Chosen-Prefix Collision on SHA-1 and Application to the PGP Web of Trust
 - [Sha256 Algorithm Explained](https://sha256algorithm.com/) [code](https://github.com/dmarman/sha256algorithm)
 - [SMHasher](https://github.com/rurban/smhasher/) is a test suite designed to test the distribution, collision, and performance properties of non-cryptographic hash functions. [another repo](https://github.com/aappleby/smhasher)
 
-### Risk Assessment and Vulnerability Management
+## Risk Assessment and Vulnerability Management
 
 - (PT-BR) [Gerenciamento de Risco Cibernético](http://minutodaseguranca.blog.br/gerenciamento-de-risco-de-seguranca-cibernetica/)
 - [RITA (Real Intelligence Threat Analytics)](https://github.com/ocmdev/rita)
@@ -61,7 +61,7 @@
 - [cset](https://github.com/cisagov/cset): Cybersecurity Evaluation Tool by CISA.gov.
 - [comply](https://github.com/strongdm/comply): Compliance automation framework, focused on SOC2.
 
-#### Guidelines
+### Guidelines
 
 - [NIST Special Publication 800-63B: Digital Identity Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
 - [Easy Ways to Build a Better P@$5w0rd](https://www.nist.gov/blogs/taking-measure/easy-ways-build-better-p5w0rd)
@@ -70,4 +70,4 @@
 - [NIST'S CYBERSECURITY FRAMEWORK](https://www.nist.gov/cyberframework)
 - [Open Security Controls Assessment Language (OSCAL)](https://github.com/usnistgov/OSCAL): NIST is developing the Open Security Controls Assessment Language (OSCAL), a set of hierarchical, XML-, JSON-, and YAML-based formats that provide a standardized representations of information pertaining to the publication, implementation, and assessment of security controls.
 
-### Patching
+## Patching

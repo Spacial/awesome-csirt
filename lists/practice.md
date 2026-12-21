@@ -1,6 +1,6 @@
 # Practice
 
-### CTFs
+## CTFs
 
 - CTFd:
   - [Deploying CTFd](https://nopresearcher.github.io/Deploying-CTFd/)
@@ -42,7 +42,7 @@
 - [Solving Zden’s “1BiTCoiN WHiTe PaPeR” Puzzle](https://jtobcat.medium.com/solving-zdens-1bitcoin-white-paper-puzzle-6ffa4963e1a2)
 - [Metasploitable3](https://github.com/rapid7/metasploitable3): is a VM that is built from the ground up with a large amount of security vulnerabilities.
 
-#### CTFs tools
+### CTFs tools
 
 - [CTFs-Exploits](https://github.com/bing0o/CTFs-Exploits)
 - [nc-chat-ctf](https://github.com/mosesrenegade/nc-chat-ctf): Chat Server for CTF Players wrapped in SSL.

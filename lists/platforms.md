@@ -1,6 +1,6 @@
 # Platforms
 
-### Operating Systems
+## Operating Systems
 
 - [bochspwn-reloaded](https://github.com/google/bochspwn-reloaded): A Bochs-based instrumentation performing kernel memory taint tracking to detect disclosure of uninitialized memory to ring 3
 - [drltrace](https://github.com/mxmssh/drltrace): Drltrace is a library calls tracer for Windows and Linux applications.
@@ -14,7 +14,7 @@
   - [MF Sniffer](https://github.com/mainframed/MFSniffer): Mainframe TN3270 unencrypted TSO session user ID and password sniffer.
 - [magic-trace](https://github.com/janestreet/magic-trace):  collects and displays high-resolution traces of what a process is doing.
 
-### Windows
+## Windows
 
 - [Awesome Advanced Windows Exploitation References](https://github.com/yeyintminthuhtut/Awesome-Advanced-Windows-Exploitation-References)
 - [windows kernel security development](https://github.com/ExpLife0011/awesome-windows-kernel-security-development)
@@ -231,7 +231,7 @@
 - [Banshee](https://github.com/eversinc33/Banshee): Experimental Windows x64 Kernel Driver/Rootkit.
 - [New Variant of DLL Search Order Hijacking Bypasses Windows 10 and 11 Protections](https://thehackernews.com/2024/01/new-variant-of-dll-search-order.html)
 
-#### Active Directory
+### Active Directory
 
 - [Active Directory Control Paths](https://github.com/ANSSI-FR/AD-control-paths)
 - [Gaining Domain Admin from Outside Active Directory](https://markitzeroday.com/pass-the-hash/crack-map-exec/2018/03/04/da-from-outside-the-domain.html), using [Responder](https://github.com/lgandx/Responder)(LLMNR/NBT-NS/mDNS Poisoner and NTLMv1/2 Relay)
@@ -312,7 +312,7 @@
 - [Ping Castle Cloud](https://github.com/vletoux/PingCastleCloud):  Audit program for AzureAD.
 - [Protection of privileged users and groups by Azure AD Restricted Management Administrative Units](https://www.cloud-architekt.net/restricted-management-administrative-unit/) [source](https://twitter.com/Thomas_Live/status/1671750717550280704)
 
-##### Mimikatz
+#### Mimikatz
 
 - [Active Directory Kill Chain Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense): This document was designed to be a useful, informational asset for those looking to understand the specific tactics, techniques, and procedures (TTPs) attackers are leveraging to compromise active directory and guidance to mitigation, detection, and prevention. And understand Active Directory Kill Chain Attack and Modern Post Exploitation Adversary Tradecraft Activity.
 - [A little tool to play with Windows security](https://github.com/gentilkiwi/mimikatz)
@@ -328,7 +328,7 @@
 - [CredentialDumping without Mimikatz](https://twitter.com/inversecos/status/1450331995112804358) ```rundll32.exe comsvcs.dll, MiniDump (Get-Process lsass).Id Temp\<NAME>.dmp full;Wait-Process -Id (Get-Process rundll32).id```
 - [Dumping Lsass Without Mimikatz](https://www.ired.team/offensive-security/credential-access-and-credential-dumping/dump-credentials-from-lsass-process-without-mimikatz)
 
-#### Powershell
+### Powershell
 
 - [PowerShell Gallery](https://www.powershellgallery.com/)
 - [PowerShell Scripts](https://github.com/Arno0x/PowerShellScripts): Collection of PowerShell scripts
@@ -360,7 +360,7 @@
 - [comsvcs MiniDump examples](https://gist.github.com/JohnLaTwC/3e7dd4cd8520467df179e93fb44a434e)
 - [Beginning PowerShell Empire - Packet Analysis](https://www.securitynik.com/2022/02/beginning-powershell-empire-packet.html)
 
-#### Office and O/365
+### Office and O/365
 
 - [Detailed properties in the Office 365 audit log](https://docs.microsoft.com/en-us/office365/securitycompliance/detailed-properties-in-the-office-365-audit-log)
 - [Office 365 Mail Forwarding Rules (and other Mail Rules too)](https://isc.sans.edu/forums/diary/Office+365+Mail+Forwarding+Rules+and+other+Mail+Rules+too/26484/)
@@ -390,7 +390,7 @@
 - [Comparison of MOTW (Mark of the Web) propagation support of archiver software for Windows](https://github.com/nmantani/archiver-MOTW-support-comparison)
 - [SnaffPoint](https://github.com/nheiniger/SnaffPoint): A tool for pointesters to find candies in SharePoint.
 
-### macOS/iOS
+## macOS/iOS
 
 - [Apple Open Source](https://opensource.apple.com/) and [Unnoficial Apple Open Source Mirror](https://github.com/apple-open-source-mirror/Security): security mirror.
 - An iOS App In [Assembly](https://github.com/richardjrossiii/iOSAppInAssembly)
@@ -460,7 +460,7 @@
 - [Dissecting TriangleDB, a Triangulation spyware implant](https://securelist.com/triangledb-triangulation-implant/110050/)
 - [kfd](https://github.com/felix-pb/kfd/): short for kernel file descriptor, is a project to read and write kernel memory on Apple devices. Attacks: [smith](https://github.com/felix-pb/kfd/blob/main/writeups/smith.md) [landa](https://github.com/felix-pb/kfd/blob/main/writeups/landa.md).
 
-### Linux/ *Nix
+## Linux/ *Nix
 
 - [BCC](https://github.com/iovisor/bcc): Tools for BPF-based Linux IO analysis, networking, monitoring, and more
 - [OpenSnitch is a GNU/Linux port of the Little Snitch application firewall](https://github.com/evilsocket/opensnitch)
@@ -523,7 +523,7 @@
 - [So You Wanna Pwn The Kernel?](https://sam4k.com/so-you-wanna-pwn-the-kernel/)
 - [SMB “Access is denied” caused by anti-NTLM relay protection](https://medium.com/tenable-techblog/smb-access-is-denied-caused-by-anti-ntlm-relay-protection-659c60089895)
 
-### UEFI
+## UEFI
 
 - [uefi-jitfuck](https://github.com/m4tx/uefi-jitfuck): A JIT compiler for Brainfuck running on x86_64 UEFI
 - [Secure Boot in the Era of the T2](https://duo.com/labs/research/secure-boot-in-the-era-of-the-t2): Continuing our series on Apple’s new T2 platform and examining the role it plays in Apple’s vision of Secure Boot.
@@ -531,11 +531,11 @@
 - [Project Mu](https://microsoft.github.io/mu/): is a modular adaptation of TianoCore's edk2 tuned for building modern devices using a scalable, maintainable, and reusable pattern. [github repo](https://github.com/microsoft/mu/)
 - [Force firmware code to be measured and attested by Secure Launch on Windows 10](https://www.microsoft.com/security/blog/2020/09/01/force-firmware-code-to-be-measured-and-attested-by-secure-launch-on-windows-10/)
 
-### Mobile
+## Mobile
 
 - [Today I make public ALL *recordings* and updated slides (+ FAQ) for my mobile security class, MOBISEC 2020!](https://twitter.com/reyammer/status/1392910107533619210) [Slides & Recordings](https://mobisec.reyammer.io/slides)
 
-#### Android
+### Android
 
 - [android-security-awesome](https://github.com/ashishb/android-security-awesome): A collection of android security related resources.
 - [tip toeing past android 7’s network security configuration](https://sensepost.com/blog/2018/tip-toeing-past-android-7s-network-security-configuration/)
@@ -563,7 +563,7 @@
 - [50 secrets codes on Android](https://canaltech.com.br/android/codigos-secretos-celular-android/)
 - [MobSecco](https://github.com/Anof-cyber/MobSecco): Cloning apk for bypassing code tampering detection, Google Safety Net and scanning vulnerable plugins.
 
-### Cloud
+## Cloud
 
 - [Scout Suite](https://github.com/nccgroup/ScoutSuite): Multi-Cloud Security Auditing Tool
 - [Cloud Security Research](https://github.com/RhinoSecurityLabs/Cloud-Security-Research): Cloud-related research releases from the Rhino Security Labs team.
@@ -586,7 +586,7 @@
 - [10 real-world stories of how we’ve compromised CI/CD pipelines](https://research.nccgroup.com/2022/01/13/10-real-world-stories-of-how-weve-compromised-ci-cd-pipelines/)
 - [GitHub Action Runners](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/github-action-runners-analyzing-the-environment-and-security-in-action), Analyzing the Environment and Security in Action.
 
-#### AWS
+### AWS
 
 - [git-secrets](https://github.com/awslabs/git-secrets): Prevents you from committing secrets and credentials into git repositories.
 - [CloudMapper](https://github.com/duo-labs/cloudmapper): CloudMapper helps you analyze your Amazon Web Services (AWS) environments.
@@ -601,7 +601,7 @@
 - [Prowler](https://github.com/toniblyx/prowler#features): Prowler is a security tool to perform AWS security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness.
 - [barq](https://github.com/Voulnet/barq): The AWS Cloud Post Exploitation framework!
 
-#### Azure
+### Azure
 
 - [SimuLand](https://github.com/Azure/SimuLand): Understand adversary tradecraft and improve detection strategies.
 - [Azure-Readiness-Checklist](https://github.com/ghostinthewires/Azure-Readiness-Checklist): This checklist is your guide to the best practices for deploying secure, scalable, and highly available infrastructure in Azure. Before you go live, go through each item, and make sure you haven't missed anything important!
@@ -612,12 +612,12 @@
 - [Finding Azurescape](https://unit42.paloaltonetworks.com/azure-container-instances/): Cross-Account Container Takeover in Azure Container Instances
 - Azure Monitor: [Malicious KQL Query](https://securecloud.blog/2022/04/27/azure-monitor-malicious-kql-query/)
 
-#### GCP/Google
+### GCP/Google
 
 - [gcp dhcp takeover code exec](https://github.com/irsl/gcp-dhcp-takeover-code-exec): Google Compute Engine (GCE) VM takeover via DHCP flood - gain root access by getting SSH keys added by google_guest_agent
 - [New research: How effective is basic account hygiene at preventing hijacking](https://security.googleblog.com/2019/05/new-research-how-effective-is-basic.html) [Five things you can do right now to stay safer online](https://www.blog.google/technology/safety-security/five-things-you-can-do-right-now-to-stay-safer-online/)
 
-### Browsers
+## Browsers
 
 - [SOK: On the Analysis of Web Browser Security](https://arxiv.org/abs/2112.15561v1)
 - [Bypassing Browser Security Warnings with Pseudo Password Fields](https://www.troyhunt.com/bypassing-browser-security-warnings-with-pseudo-password-fields/)
@@ -631,7 +631,7 @@
 - [Firefox: How a website could steal all your cookies](https://medium.com/bugbountywriteup/firefox-and-how-a-website-could-steal-all-of-your-cookies-581fe4648e8d)
 - [Online Trackers Increasingly Switching to Invasive CNAME Cloaking Technique](https://thehackernews.com/2021/02/online-trackers-increasingly-switching.html)
 
-#### Browsers Addons
+### Browsers Addons
 
 - [Addons for Firefox](https://twitter.com/hackermaderas/status/1213872817789456384)
 - [LinkGopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/)

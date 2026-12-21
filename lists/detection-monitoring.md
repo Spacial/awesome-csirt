@@ -1,6 +1,6 @@
 # Detection & Monitoring
 
-### Blue Team
+## Blue Team
 
 - MITRE ATT&CK:
   - [ATTACK-Tools](https://github.com/nshalabi/ATTACK-Tools): Utilities for MITRE™ ATT&CK
@@ -51,7 +51,7 @@
 - [SOCless](https://twilio-labs.github.io/socless/): [The SOCless automation framework](https://github.com/twilio-labs/socless)
 - [Ten strategies of a world-class cybersecurity operations center](https://www.mitre.org/publications/all/ten-strategies-of-a-world-class-cybersecurity-operations-center)
 
-### SIEM
+## SIEM
 
 - [Sigma](https://github.com/SigmaHQ/sigma): Generic Signature Format for SIEM Systems
 - [Events Heatmap](https://codepen.io/anon/pen/wYbpVW)
@@ -78,7 +78,7 @@
 - [Laurel](https://github.com/threathunters-io/laurel): Transform Linux Audit logs for SIEM usage
 - [Matano](https://github.com/matanolabs/matano): The open-source [security lake platform for AWS](https://www.matano.dev/blog/2022/08/11/announcing-matano).
 
-### DNS
+## DNS
 
 - [dnstwist](https://github.com/elceef/dnstwist)
 - [Plight At The End Of The Tunnel](https://www.endgame.com/blog/technical-blog/plight-end-tunnel)
@@ -110,7 +110,7 @@
 - [Passive DNS - Common Output Format](https://github.com/adulau/pdns-qof/) [improving internet wide scanning with dynamic scanning](https://github.com/adulau/active-scanning-techniques/blob/main/slides/active-scanning.pdf)
 - [DNS loophole makes nation-state level spying as easy as registering a domain](https://www.wiz.io/blog/black-hat-2021-dns-loophole-makes-nation-state-level-spying-as-easy-as-registering-a-domain) [Dynamic DNS Leakage Tester](https://dynamic-dns-checker.tools.wiz.io/)
 
-### WAFs
+## WAFs
 
 - [Web Application Penetration Testing Notes](https://techvomit.net/web-application-penetration-testing-notes/)
 - [quarantyne](https://github.com/quarantyne/quarantyne): Modern Web Firewall: stop account takeovers, weak passwords, cloud IPs, DoS attacks, disposable emails
@@ -170,7 +170,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   - Maybe historical whois will show the originating IP. Some people add CloudFlare AFTER the site is set up. I 'd try RiskIQ...I've had better luck than with SecurityTrails. You can also try FarSight, Shodan, BinaryEdge, and ZoomEye to see if you can find anything.
 - [A Scientific Notation Bug in MySQL left AWS WAF Clients Vulnerable to SQL Injection](https://www.gosecure.net/blog/2021/10/19/a-scientific-notation-bug-in-mysql-left-aws-waf-clients-vulnerable-to-sql-injection/)
 
-### Purple Team
+## Purple Team
 
 - [Purple Cloud](https://github.com/iknowjason/PurpleCloud): An Infrastructure as Code (IaC) deployment of a small Active Directory pentest lab in the cloud. The deployment simulates a semi-realistic corporate enterprise Active Directory with a DC and endpoints. Purple team goals include blue team detection capabilities and R&D for detection engineering new approaches. On [kiploit](https://www.kitploit.com/2020/09/purplecloud-infrastructure-as-code-iac.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+PentestTools+%28PenTest+Tools%29)
 - [PRO TIP when looking through logs on Windows. Use WEVTUTIL.exe](https://twitter.com/jorgeorchilles/status/1358203486614224898)
