@@ -257,14 +257,14 @@
   - [BloodHound.py](https://github.com/fox-it/BloodHound.py): A Python based ingestor for BloodHound.
   - [BloodHound-Tools](https://github.com/zeronetworks/BloodHound-Tools): Collection of tools that reflect the network dimension into Bloodhound's data.
 - [Kerberos basics & (ab)use of Certificates within Active Directory (i.e. AD CS and PKINIT)](https://twitter.com/_nwodtuhs/status/1451510341041594377): [The Hacker Recipes](https://github.com/ShutdownRepo/The-Hacker-Recipes):
-  - [Pass the Certificate](https://www.thehacker.recipes/ad/movement/kerberos/pass-the-certificate)
+  - [Pass the Certificate](http://web.archive.org/web/20260609131538/https://www.thehacker.recipes/ad/movement/kerberos/pass-the-certificate)
   - [UnPAC the hash](https://www.thehacker.recipes/ad/movement/kerberos/unpac-the-hash)
   - [Shadow Credentials](https://www.thehacker.recipes/ad/movement/kerberos/shadow-credentials)
   - [Certificate Services (AD-CS)](https://www.thehacker.recipes/ad/movement/ad-cs)
   - [Certificate templates](https://www.thehacker.recipes/ad/movement/ad-cs/certificate-templates)
-  - [CA configuration](https://www.thehacker.recipes/ad/movement/ad-cs/ca-configuration)
+  - [CA configuration](http://web.archive.org/web/20240529113748/https://www.thehacker.recipes/ad/movement/ad-cs/ca-configuration)
   - [Access controls](https://www.thehacker.recipes/ad/movement/ad-cs/access-controls)
-  - [Web endpoints](https://www.thehacker.recipes/ad/movement/ad-cs/web-endpoints)
+  - [Web endpoints](http://web.archive.org/web/20230324024037/https://www.thehacker.recipes/ad/movement/ad-cs/web-endpoints)
 - Kerberos:
   - [Using Kerberos for Authentication Relay Attacks](https://googleprojectzero.blogspot.com/2021/10/using-kerberos-for-authentication-relay.html)
   - [Kerberos basics & (ab)use of Certificates within Active Directory (i.e. AD CS and PKINIT)](https://twitter.com/_nwodtuhs/status/1451510341041594377/photo/1)
@@ -335,7 +335,7 @@
 - [Example of Malicious DLL Injected in PowerShell](https://isc.sans.edu/diary/26512)
 - [Empire](https://github.com/BC-SECURITY/Empire): Empire is a PowerShell and Python 3.x post-exploitation framework.
 - [Invisi-Shell](https://github.com/OmerYa/Invisi-Shell): Hide your Powershell script in plain sight. Bypass all Powershell security features.
-- [DevSec Defense](https://www.x33fcon.com/archive/2018/slides/x33fcon18_DevSecDefense_DanielBohannon.pdf)- How DevOps Practices Can Drive Detection Development For Defenders
+- [DevSec Defense](http://web.archive.org/web/2024/https://www.x33fcon.com/archive/2018/slides/x33fcon18_DevSecDefense_DanielBohannon.pdf)- How DevOps Practices Can Drive Detection Development For Defenders
 - [Chimera](https://github.com/tokyoneon/chimera): is a (shiny and very hack-ish) PowerShell obfuscation script designed to bypass AMSI and commercial antivirus solutions.
 - [Geeking out with UEFI, again](https://oofhours.com/2020/11/25/geeking-out-with-uefi-again/)
 - [PrivescCheck](https://github.com/itm4n/PrivescCheck): Privilege Escalation Enumeration Script for Windows
