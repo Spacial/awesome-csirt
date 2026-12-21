@@ -11,11 +11,12 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
   - [x] Re-enable MD004/MD005/MD007 in `.markdownlint-cli2.jsonc` once conformant — done in PR #64; CI green at e120612
   - [ ] Close #50 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
 - [x] [#52] Open CONTRIBUTING section in Contents — created `CONTRIBUTING.md` (fixes broken intro link) + `## Contributing` section with TOC entry
+  - [ ] Close #52 — awaiting manual close by maintainer (gh PAT lacks issue-write scope)
 - [ ] [#51] Split README.md into topic pages under lists/
-  - [ ] Audit top-level sections and item counts
-  - [ ] Move largest sections to `lists/<topic>.md`, one per PR
-  - [ ] Update Contents/TOC and Repository Files index
-  - [ ] Fix anchor links into README.md in the same PR
+  - [x] Audit top-level sections and item counts — audited 2026-12-21: 2,437 items / ~3.4k lines. Split candidates by size: Platforms(520, Windows:361), Malware/RE(304), Vulns&Exploitation(227), Defense(254), Offensive(251), Threat Intel(153), Tools(153), Getting Started(127 — keep per issue), Detection(92), Misc(88), Forensics(77), Hardware/ICS(64), IR(54), Practice(41)
+  - [x] Move largest sections to `lists/<topic>.md` — all 13 top-level sections split at once (incident-response, threat-intelligence, detection-monitoring, digital-forensics, malware-analysis, vulnerabilities-exploitation, offensive-security, platforms, hardware-ics-radio, defense-secure-development, tools, practice, miscellaneous); README 3.5k → 250 lines; Getting Started kept in README per issue
+  - [x] Update Contents/TOC and Repository Files index — TOC trimmed to kept sections; Topic Lists index now lists all 26 pages
+  - [x] Fix anchor links into README.md in the same PR — `[Cloudfail tool](#cloud)` (Tools) → `platforms.md#cloud`; relative links inside lists/ fixed (`lists/botnets.md` → `botnets.md` etc.)
 
 ## Backlog
 
