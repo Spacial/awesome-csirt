@@ -364,6 +364,7 @@ Some good places to visit:
 - [Risk Management Framework for Systems and Organizations Introductory Course](https://csrc.nist.gov/CSRC/media/Projects/risk-management/images-media/rmf-training/intro-course-v2_0/index.html)
 - [cset](https://github.com/cisagov/cset): Cybersecurity Evaluation Tool by CISA.gov.
 - [comply](https://github.com/strongdm/comply): Compliance automation framework, focused on SOC2.
+- [HackerMe](https://hackerme.ai/): External website security scanner with a free tier; reports findings and fixes in plain language, with daily automated monitoring.
 
 #### Guidelines
 
