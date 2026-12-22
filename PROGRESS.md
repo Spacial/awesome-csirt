@@ -22,6 +22,15 @@ Tracking file for repo tasks. Keep one section per task; tick checkboxes as work
 
 - [x] Triage old issues/PRs (#17–#49) — done 2026-12-21: spam #21/#15 identified (await manual close), superseded lychee reports identified, PRs #66/#68 closed as self-promo on moved sections
 - [x] Fix hard-dead links from report #69 — done 2026-12-21 via PR #71: 15 entries (404/410) replaced with verified Wayback snapshots or live URLs; soft failures (403/429/5xx) kept per #50 policy. #69 awaits manual close
+- [x] Review all open PRs — done 2026-12-22 (all 10 targeted pre-split README and conflicted; each item live-checked + repo metadata checked before deciding):
+  - ✅ Accepted & ported via PR #72: #39 (Stealer Fingerprints — Cystack, 26★), #34 (Whatoblock), #36 (Breach House + Have I Been Ransomed) → closed as completed
+  - ❌ #17 KEV Deadline Planner — app + repo both 404 (dead)
+  - ❌ #41 Dark Radar — 0★ repo, author account new w/ 89 repos 0 followers (unverifiable)
+  - ❌ #49 Impostro — self-promo (product + 1★ repo created same day as PR)
+  - ❌ #27 Spoof Me — ~6 users, anonymous author, marketing-heavy
+  - ❌ #26 Opsis / #37 InboxShield — freemium/no-history; #37 pattern-matched #49 self-promo
+  - ❌ #24 shadowban replacement — shorturl.at unverifiable + replacement lacks history
+  - Result: 0 open PRs; accept bar = live URL + traceable link + some adoption/history
 - [ ] Mark historical/stale items (2018–2021 conference slides, old news) as such
 
 ## Done
