@@ -175,6 +175,9 @@
 - [Stealth plane in flight](https://www.google.com/maps/place/39%C2%B001'18.5%22N+93%C2%B035'40.5%22W/@39.0217135,-93.5945882,163m/data=!3m1!1e3!4m5!3m4!1s0x0:0xd87af7588b9c362e!8m2!3d39.0218056!4d-93.5945833)
 - [ExportData](https://www.exportdata.io/): Twitter data export tool. Allows downloading historical tweets since 2006, exporting followers & followings and collects historical trends in 467 locations.
 - [DetectDee](https://github.com/piaolin/DetectDee): Hunt down social media accounts by username, email or phone across social networks.
+- [Whatoblock](https://whatoblock.com/): IP lookups based on honeypot observations (scanning, botnet, proxy and Tor exit activity), with the captured payload for each record.
+- [Breach House](https://breach.house/): Search engine for ransomware and breach listings, with the source and discovery date of each one. It has a token-based API.
+- [Have I Been Ransomed?](https://haveibeenransom.com/): Check whether an organisation's email addresses, phone numbers or domains have been leaked by ransomware gangs, stealers or traditional breaches. Search on the web or through an API.
 
 ### OSINT Webscraping
 
