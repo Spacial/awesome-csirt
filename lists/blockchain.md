@@ -15,6 +15,11 @@
 
 - [Ethereum in BigQuery](https://cloud.google.com/blog/products/data-analytics/ethereum-bigquery-public-dataset-smart-contract-analytics): a Public Dataset for smart contract analytics
 
+## Nano
+
+- [nano-node](https://github.com/nanocurrency/nano-node): Reference node for Nano (XNO); its RPC answers account, balance and block lookups during an investigation.
+- [Nanexplorer](https://nanexplorer.com): Nano (XNO) block explorer for account history and block details.
+
 ## Code
 
 - [ercfund](https://github.com/ScJa/ercfund): An open-ended investment fund implementation on the Ethereum blockchain for managing ERC20 tokens
