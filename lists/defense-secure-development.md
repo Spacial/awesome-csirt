@@ -19,6 +19,7 @@
 - [Keyringer](https://keyringer.pw/): encrypted and distributed secret sharing software
 - [Keystone Project](https://keystone-enclave.org/). Github: [Keystone Enclave](https://github.com/keystone-enclave/)
 - [linux-hardened](https://github.com/copperhead/linux-hardened): Minimal supplement to upstream Kernel Self Protection Project changes.
+- [Linux Hardening Guide](https://secure-os.org/articles/linux-hardening/): Free guide to hardening a Linux desktop or server in order of threat model: sysctl kernel settings, AppArmor/SELinux, SSH, firewall and audit logging, with the commands for each step.
 - [List of sites with two factor auth](https://github.com/2factorauth/twofactorauth)
 - [nftables](https://www.funtoo.org/Package:Nftables): nftables is the successor to iptables. It replaces the existing iptables, ip6tables, arptables and ebtables framework. It uses the Linux kernel and a new userspace utility called nft. nftables provides a compatibility layer for the ip(6)tables and framework.
 - Nice article with a lot of resources: [Common approaches to securing Linux servers and what runs on them.](https://medium.com/@ageis/common-approaches-to-securing-linux-servers-and-what-runs-on-them-dadcacc5388b)
