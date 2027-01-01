@@ -178,6 +178,7 @@
 - [Whatoblock](https://whatoblock.com/): IP lookups based on honeypot observations (scanning, botnet, proxy and Tor exit activity), with the captured payload for each record.
 - [Breach House](https://breach.house/): Search engine for ransomware and breach listings, with the source and discovery date of each one. It has a token-based API.
 - [Have I Been Ransomed?](https://haveibeenransom.com/): Check whether an organisation's email addresses, phone numbers or domains have been leaked by ransomware gangs, stealers or traditional breaches. Search on the web or through an API.
+- [Sumlator](https://sumlator.com/explorer): Free zero-login passive web reconnaissance and infrastructure intelligence across 6.6M+ crawled websites and 19.39M+ ranked domains — search raw HTML, HTTP security headers, DNS/TLS/SPF/DMARC posture, reverse IP/ASN pivots, and a 126.1M-domain Common Crawl backlink graph via web UI, public JSON API, MIT CLI, or 20-tool MCP server.
 
 ### OSINT Webscraping
 
